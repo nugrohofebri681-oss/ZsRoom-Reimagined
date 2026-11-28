@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#191d17">
+<title>ZsRoom — The Luxury Residence</title>
+<link rel="icon" href="./art/animals/cat/cat.png">
+<link rel="stylesheet" href="./game/style.css">
+<script type="module" src="./game/main.js"></script>
+</head>
+<body>
+<main class="game">
+  <header>
+    <div class="brand"><small>THE LUXURY RESIDENCE</small><h1>ZsRoom <em>Reimagined</em></h1></div>
+    <div class="toolbar">
+      <button id="map" type="button">Residence</button>
+      <button id="bag" type="button">Satchel <span id="count">0</span></button>
+      <button id="sound" type="button" aria-pressed="false">Sound off</button>
+    </div>
+  </header>
+  <section class="stage" aria-label="Residence exploration">
+    <canvas id="world" width="1536" height="1024" aria-label="Illustrated room. Click to walk or use the arrow keys."></canvas>
+    <div class="scene-label"><span id="period">Afternoon</span><strong id="room">Master bedroom</strong></div>
+    <div class="hotspots" id="hotspots"></div>
+    <div class="loading" id="loading" role="status">Opening the residence…</div>
+    <p id="notice" class="notice" role="status" hidden></p>
+  </section>
+  <footer>
+    <p>Tap the floor to walk. Select a marker to interact.</p>
+    <div class="footer-actions"><button id="character" type="button">Playing as Zila</button><button id="stand" type="button" hidden>Stand up</button></div>
+  </footer>
+</main>
+<dialog id="panel" aria-labelledby="panel-title">
+  <div class="panel-top"><h2 id="panel-title"></h2><button id="close" aria-label="Close panel" type="button">Close</button></div>
+  <img id="panel-art" alt="" hidden>
+  <div class="panel-body"><div id="panel-copy"></div><div id="panel-actions" class="panel-actions"></div></div>
+</dialog>
+</body>
+</html>

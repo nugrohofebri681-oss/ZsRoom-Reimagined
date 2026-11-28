@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 tools/serve_game.py",
+    "build": "python3 tools/build_game.py",
+    "test": "node --test"
+  }
+}
