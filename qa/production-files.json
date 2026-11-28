@@ -1,0 +1,572 @@
+[
+  {
+    "path": "art/scenes/W01/home/bedroom/README.md",
+    "bytes": 3427,
+    "sha256": "ecb7819c4ff7ab2057b98a1bde4ff9b4e09cc1f631626aac5f234445b0dcb297"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/activities/cat.webp",
+    "bytes": 674212,
+    "sha256": "8d078009b38bb153ec5a568686e857962927c01a66f1abde9fe1a5e329daa2d3",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/activities/desk.webp",
+    "bytes": 675638,
+    "sha256": "4dd60b25a471f578df57fa6db3f9421fea98ca7e87baa1cf3830f4658f1291ca",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/activities/reading.webp",
+    "bytes": 678844,
+    "sha256": "a441e4fac7021d3ca0120718a9386ea08e666ad8e58817d29c431649d7839a0c",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/activities/source/cat.png",
+    "bytes": 3220752,
+    "sha256": "b20b2f8319be3c5ec88e1d01be0b206420e100659484421748f15639e65da5fd",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/activities/source/desk.png",
+    "bytes": 3261637,
+    "sha256": "b86d64df636f26934792991849594cd4284cadb6abaebdbdebd29bf9b915f2e2",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/activities/source/reading.png",
+    "bytes": 3402232,
+    "sha256": "2980eeeb1a820e624c537d4d0b9b1d52c1d99273f7211a83817445642dd3e23d",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/activities/source/vanity.png",
+    "bytes": 3470378,
+    "sha256": "3627a4520d5db90865b257d2b8a22b63588935387671d1de49b96639e35f5618",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/activities/source/wardrobe.png",
+    "bytes": 3456787,
+    "sha256": "7167f14d9d8ca798a17d57352d7236af0fb4e1dab06c68452f215990fc88513e",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/activities/source/window.png",
+    "bytes": 3913722,
+    "sha256": "9524611f2414cb92cacc7bfecf83282a011402b1ac1a6be79aa3d9936fc097b1",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/activities/vanity.webp",
+    "bytes": 736006,
+    "sha256": "f5b2f902f938f658e1243f4142aee10fcd3c74949aba27485c0cb8d183657b63",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/activities/wardrobe.webp",
+    "bytes": 733708,
+    "sha256": "9574694a5194cccf7ab06ae8a6db2a420cb60e831370952b761a8c164baa06ec",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/activities/window.webp",
+    "bytes": 842126,
+    "sha256": "2f1707d1590b83c760be071f5f47b3316670fbfb33628b4107904f023543970e",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/anchors.json",
+    "bytes": 1097,
+    "sha256": "6f2bd9d2c4d750dcb05bbe01c8e4f4431edd643f2887c21c88ecd2e760709165"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/foreground/bed-foot.png",
+    "bytes": 246158,
+    "sha256": "37dc2bbd92e1aad4512de1ff9a4486b76118ff25d82c02b0fb8f523f2b571d0c",
+    "dimensions": [
+      303,
+      310
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/foreground/blanket.png",
+    "bytes": 267486,
+    "sha256": "777fd632e60aa420632b1df9dbebcbf646fde80e0d3d9c720223ac0417effc44",
+    "dimensions": [
+      372,
+      281
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/foreground/chair-back.png",
+    "bytes": 50013,
+    "sha256": "29ba63ec288a9e0ce20e779492101f37b25fd062166a0bcc92ff4ab15cf2d979",
+    "dimensions": [
+      122,
+      157
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/foreground/desk-lip.png",
+    "bytes": 31910,
+    "sha256": "22ef1f2ce96d9e7f0398518770ad018b4e938d8020badb747759bda60632d6eb",
+    "dimensions": [
+      395,
+      34
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/foreground/door-jamb.png",
+    "bytes": 23422,
+    "sha256": "090b2d30a24e8cd51948ca448c136e2e7e19cdf73c16f7a094641dd438543354",
+    "dimensions": [
+      24,
+      497
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/foreground/fern.png",
+    "bytes": 156210,
+    "sha256": "23e6303f6ba3ace31cf9468a88ac5305a129f436004c4c6e13641dbe664945a8",
+    "dimensions": [
+      203,
+      273
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/foreground/trunk.png",
+    "bytes": 139374,
+    "sha256": "886aeba972cb2d3ad816ee28e8953331ccc83cff895289a98ba74854d646d0ba",
+    "dimensions": [
+      261,
+      204
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/foreground/wardrobe-edge.png",
+    "bytes": 11984,
+    "sha256": "3819c3bd960c28e39e627827818b13c4ed852d96db8a91e58920cca32ce9e8f0",
+    "dimensions": [
+      14,
+      364
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/interactions.json",
+    "bytes": 15516,
+    "sha256": "c0a89b1462a8459be34844565dc09c1e90b6a585e79cec23da25689c146bffdb"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/navigation.json",
+    "bytes": 5181,
+    "sha256": "59ea2c69fd87bd9fced9072ddbedf484064b29aceb56464deeb49af6a31ab3f4"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/qa/activities.jpg",
+    "bytes": 347890,
+    "sha256": "9ee936a77014d2cb53626dd471607e24246b419b599fd51afda66c7abd493227",
+    "dimensions": [
+      1260,
+      640
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/qa/navigation.jpg",
+    "bytes": 666475,
+    "sha256": "a4227d03dd63bd6cc0b4dce0d5a44601ca0297953f0153ade34e0de797533b8e",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/qa/occupied.jpg",
+    "bytes": 763995,
+    "sha256": "be72cf3c6d187cf3adfbc3c8b2d5af56f5eca6f4afa8440310d50c8a45b22117",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/qa/poses-zila.jpg",
+    "bytes": 208060,
+    "sha256": "4f41215c5c5e87fde8414a958cd7fe0622bfc27355bd4eed2d29eb674abc904d",
+    "dimensions": [
+      1440,
+      360
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/qa/poses-zs.jpg",
+    "bytes": 209038,
+    "sha256": "2f879fcdee40e8434ed9f2ecf2f1079b54113d4f82b097cf113ceb2cead8723f",
+    "dimensions": [
+      1440,
+      360
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/qa/scale-zila.jpg",
+    "bytes": 246705,
+    "sha256": "45132d1334bb2a263672042418da1151611b51a80c3d4469dc66f41ef26e95c7",
+    "dimensions": [
+      1215,
+      630
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/qa/scale-zs.jpg",
+    "bytes": 246927,
+    "sha256": "9ec81330b05be74931a14701a41f66003f8e6ce7b70369df6f3f4cd386c25452",
+    "dimensions": [
+      1215,
+      630
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/qa/validation.json",
+    "bytes": 296,
+    "sha256": "fb55ac85f9a8766c3908153cad4a0d89f89cbd161d72d64656faf1f7edae7366"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/scene.json",
+    "bytes": 10916,
+    "sha256": "ee5277d6a1155bac1d2a4e33de279db687eb125dd88b53801819e33fe95c65ca"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/world-source.png",
+    "bytes": 3825188,
+    "sha256": "57913b6e22e537d4e2b5ed7942d2af0374787f126a5e361869d8500704ef96ca",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/scenes/W01/home/bedroom/world.webp",
+    "bytes": 800362,
+    "sha256": "c428affdd4ff896600bfc26caad1a7efc8762f32cbc80e2aee1c479b26e289aa",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/worlds/W01/landmarks.jpg",
+    "bytes": 411728,
+    "sha256": "2f7a2cabe1aeb3f065c3da62640d0f9a5722c92b516db1f309a55de543e3bad7",
+    "dimensions": [
+      1280,
+      680
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/worlds/W01/layout.json",
+    "bytes": 2899,
+    "sha256": "568e02e831ac9159f84a09c0a8fe152c1d6483191d197f6b86ec83a1cf6b0c08"
+  },
+  {
+    "path": "art/worlds/W01/overview-source.png",
+    "bytes": 4339221,
+    "sha256": "a6b37523f8be4890839ff653dbe864dcce152e65aef5f563de0313bbc0df81ba",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/worlds/W01/overview.webp",
+    "bytes": 899620,
+    "sha256": "8b0a67f2ee3e04218cc1fd4931844697f4636b5d5d2c8df6941847344151298b",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/animals/cat/cat.json",
+    "bytes": 1726,
+    "sha256": "aa64d207aad5481c0b4dd0256b7450f1c23fe97118ac12c300389f9cbf11d380"
+  },
+  {
+    "path": "art/animals/cat/cat.png",
+    "bytes": 15680,
+    "sha256": "0c09b3c22da3e3f7b969112e3a871d8ebabe630ff35c4253223e9e547b06c4be",
+    "dimensions": [
+      126,
+      78
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/animals/cat/source.png",
+    "bytes": 2287886,
+    "sha256": "e9473a06ad651b27507be8f853f9aa0913bdefb9bea0a6681af9ad40be66fd45",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/characters/zila/motion-v1/density-2x.json",
+    "bytes": 6655,
+    "sha256": "2dbfecaefc2d95b2844a8f3dc87256e3116165e68fdde54fb786ea3345faf8de"
+  },
+  {
+    "path": "art/characters/zila/motion-v1/motion.json",
+    "bytes": 10554,
+    "sha256": "96c2310219d16f17a484b9504c75d32c49264b6741361570fcb0e14bc7612a62"
+  },
+  {
+    "path": "art/characters/zila/motion-v1/pose-key.jpg",
+    "bytes": 68162,
+    "sha256": "e4499473a1d94c752afa8a525123c3e35695827e38a88dfeb5c814fea1682b1a",
+    "dimensions": [
+      920,
+      615
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/characters/zila/motion-v1/poses-2x.png",
+    "bytes": 691203,
+    "sha256": "062cad366a0fe4bc273f9841772d920498013158439b3bd7e3df24b58d7913b5",
+    "dimensions": [
+      876,
+      1056
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/characters/zila/motion-v1/poses-source.png",
+    "bytes": 1561683,
+    "sha256": "e336b33daa2051f0f53cfe02383b4e6b845f251bd5736d2833ac395403469508",
+    "dimensions": [
+      1086,
+      1448
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/characters/zila/motion-v1/poses.png",
+    "bytes": 204967,
+    "sha256": "33f29c3520a2a6901aee4e83ec052f28b2f3d8184fdc2419634741df4da0c356",
+    "dimensions": [
+      444,
+      536
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/characters/zila/motion-v1/standing-2x.png",
+    "bytes": 309210,
+    "sha256": "b93ccc34e6a20d4a10f207cf840ceead7b33bae3fd384e949740e7ef6db5aa11",
+    "dimensions": [
+      384,
+      628
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/characters/zila/motion-v1/walk-2x.png",
+    "bytes": 1058743,
+    "sha256": "9524fdc8d453fa341e2b8028428238dc866719e3ecbca1e71f9f59e3aebe20c0",
+    "dimensions": [
+      712,
+      1256
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/characters/zila/motion-v1/walk-source.png",
+    "bytes": 1281177,
+    "sha256": "0544c4788623ba389de78c38138e5542822b426fd8e65c6069488547b515abea",
+    "dimensions": [
+      1199,
+      1312
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/characters/zila/motion-v1/walk.png",
+    "bytes": 317246,
+    "sha256": "c552dee2b0acec39cca3dba29071ec05bf26f87fc950ff1805f1cf797abdb938",
+    "dimensions": [
+      364,
+      636
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/characters/zs/motion-v1/density-2x.json",
+    "bytes": 6654,
+    "sha256": "6a198101958cb3ed81f31cd23f90b6baebe159f4aa56a5e66d5c0528b018d263"
+  },
+  {
+    "path": "art/characters/zs/motion-v1/motion.json",
+    "bytes": 10555,
+    "sha256": "78e3279c0a7f6cb1ae7d2b44eb02e3019b6ff4fd95f5a9e003bfb1e52d77f06a"
+  },
+  {
+    "path": "art/characters/zs/motion-v1/pose-key.jpg",
+    "bytes": 68602,
+    "sha256": "fc55e8ab86839825f92b05ac88fe5fdd7e85c315caabae424432a62c18b1d45a",
+    "dimensions": [
+      920,
+      615
+    ],
+    "mode": "RGB"
+  },
+  {
+    "path": "art/characters/zs/motion-v1/poses-2x.png",
+    "bytes": 665737,
+    "sha256": "ca43f86c15f31b3bad597afc93c5e417b89a90ec717d9fa2e4925dc655a7c735",
+    "dimensions": [
+      852,
+      1088
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/characters/zs/motion-v1/poses-source.png",
+    "bytes": 1329570,
+    "sha256": "f8b5fb9680672a453d0116626999e5583519788ec040aa34911a12c48f075864",
+    "dimensions": [
+      1086,
+      1448
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/characters/zs/motion-v1/poses.png",
+    "bytes": 197181,
+    "sha256": "b6a3516f825313b3f32e343d0cd8edbcf0af154a479b69fb1948a9a29faab603",
+    "dimensions": [
+      432,
+      552
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/characters/zs/motion-v1/standing-2x.png",
+    "bytes": 328345,
+    "sha256": "d5df1ece6d02abf479864f30890e79a1064eaca4d4d79cdabf3525856454831f",
+    "dimensions": [
+      360,
+      648
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/characters/zs/motion-v1/walk-2x.png",
+    "bytes": 1066313,
+    "sha256": "f6ba15e8debd9d983f4d64497ebbef1fd33f68858ed88225bf723e1db9adc1b8",
+    "dimensions": [
+      776,
+      1296
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/characters/zs/motion-v1/walk-source.png",
+    "bytes": 1094519,
+    "sha256": "e06f03a4cbfaa21748bb7c4bc03f66056bbe7d5bcda3f1260007dfb22469b76b",
+    "dimensions": [
+      1217,
+      1293
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "art/characters/zs/motion-v1/walk.png",
+    "bytes": 320606,
+    "sha256": "6edbe79ebd1cbfecdca1007a8108cca237ecc0fe696a2aae49e3dc9d1369dd9a",
+    "dimensions": [
+      396,
+      656
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "path": "qa/walk.gif",
+    "bytes": 240828,
+    "sha256": "6c49a998b6ee2e43395eb8d997ae0241a2bf8f0091bbf55b4675c198faba30b5",
+    "dimensions": [
+      840,
+      445
+    ],
+    "mode": "P"
+  }
+]

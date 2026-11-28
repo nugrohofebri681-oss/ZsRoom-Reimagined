@@ -1,0 +1,1121 @@
+[
+  {
+    "id": "bed-rest",
+    "polygon": [
+      [
+        1173,
+        549
+      ],
+      [
+        1370,
+        549
+      ],
+      [
+        1370,
+        616
+      ],
+      [
+        1173,
+        616
+      ]
+    ],
+    "approach": [
+      926,
+      738
+    ],
+    "facing": "right",
+    "pose": "sleep",
+    "masks": [
+      "blanket",
+      "bed-foot"
+    ],
+    "activity": "reading",
+    "anchor": "pillow",
+    "behavior": "Lie on the bed and rest until the selected wake time.",
+    "states": [
+      "resting",
+      "awake"
+    ]
+  },
+  {
+    "id": "bed-edge",
+    "polygon": [
+      [
+        1019,
+        674
+      ],
+      [
+        1146,
+        674
+      ],
+      [
+        1146,
+        722
+      ],
+      [
+        1019,
+        722
+      ]
+    ],
+    "approach": [
+      926,
+      738
+    ],
+    "facing": "right",
+    "pose": "sit-bed",
+    "masks": [],
+    "activity": "reading",
+    "anchor": "bed-seat",
+    "behavior": "Sit at the foot to read or stand again.",
+    "states": [
+      "seated"
+    ]
+  },
+  {
+    "id": "pillow",
+    "polygon": [
+      [
+        1314,
+        469
+      ],
+      [
+        1482,
+        469
+      ],
+      [
+        1482,
+        547
+      ],
+      [
+        1314,
+        547
+      ]
+    ],
+    "approach": [
+      926,
+      738
+    ],
+    "facing": "right",
+    "pose": "idle",
+    "masks": [],
+    "activity": null,
+    "anchor": null,
+    "behavior": "Fluff the pillow before resting.",
+    "states": [
+      "fluffed"
+    ]
+  },
+  {
+    "id": "plaid-blanket",
+    "polygon": [
+      [
+        1112,
+        632
+      ],
+      [
+        1296,
+        632
+      ],
+      [
+        1296,
+        702
+      ],
+      [
+        1112,
+        702
+      ]
+    ],
+    "approach": [
+      926,
+      738
+    ],
+    "facing": "right",
+    "pose": "idle",
+    "masks": [],
+    "activity": null,
+    "anchor": null,
+    "behavior": "Set blanket preference for the next rest.",
+    "states": [
+      "folded",
+      "warm"
+    ]
+  },
+  {
+    "id": "nightstand-book",
+    "polygon": [
+      [
+        1230,
+        435
+      ],
+      [
+        1304,
+        435
+      ],
+      [
+        1304,
+        464
+      ],
+      [
+        1230,
+        464
+      ]
+    ],
+    "approach": [
+      926,
+      738
+    ],
+    "facing": "right",
+    "pose": "sit-bed",
+    "masks": [],
+    "activity": "reading",
+    "anchor": "bed-seat",
+    "behavior": "Choose a bedside reading entry.",
+    "states": [
+      "reading"
+    ]
+  },
+  {
+    "id": "bedside-light",
+    "polygon": [
+      [
+        1309,
+        302
+      ],
+      [
+        1390,
+        302
+      ],
+      [
+        1390,
+        434
+      ],
+      [
+        1309,
+        434
+      ]
+    ],
+    "approach": [
+      926,
+      738
+    ],
+    "facing": "right",
+    "pose": "idle",
+    "masks": [],
+    "activity": null,
+    "anchor": null,
+    "behavior": "Toggle the bedside lamp.",
+    "states": [
+      "on",
+      "off"
+    ]
+  },
+  {
+    "id": "desk-laptop",
+    "polygon": [
+      [
+        699,
+        258
+      ],
+      [
+        797,
+        258
+      ],
+      [
+        797,
+        342
+      ],
+      [
+        699,
+        342
+      ]
+    ],
+    "approach": [
+      792,
+      518
+    ],
+    "facing": "up",
+    "pose": "sit-chair",
+    "masks": [
+      "chair-back"
+    ],
+    "activity": "desk",
+    "anchor": "desk-seat",
+    "behavior": "Open the desk activity hub.",
+    "states": [
+      "laptop-open"
+    ]
+  },
+  {
+    "id": "desk-chair",
+    "polygon": [
+      [
+        605,
+        338
+      ],
+      [
+        752,
+        338
+      ],
+      [
+        752,
+        491
+      ],
+      [
+        605,
+        491
+      ]
+    ],
+    "approach": [
+      696,
+      605
+    ],
+    "facing": "up",
+    "pose": "sit-chair",
+    "masks": [
+      "chair-back"
+    ],
+    "activity": "desk",
+    "anchor": "desk-seat",
+    "behavior": "Sit at the writing desk.",
+    "states": [
+      "seated"
+    ]
+  },
+  {
+    "id": "reference-books",
+    "polygon": [
+      [
+        590,
+        242
+      ],
+      [
+        666,
+        242
+      ],
+      [
+        666,
+        318
+      ],
+      [
+        590,
+        318
+      ]
+    ],
+    "approach": [
+      792,
+      518
+    ],
+    "facing": "up",
+    "pose": "sit-chair",
+    "masks": [
+      "chair-back"
+    ],
+    "activity": "desk",
+    "anchor": "desk-seat",
+    "behavior": "Select a study reference from the upright volumes.",
+    "states": [
+      "bookmark"
+    ]
+  },
+  {
+    "id": "desk-envelope",
+    "polygon": [
+      [
+        797,
+        314
+      ],
+      [
+        858,
+        314
+      ],
+      [
+        858,
+        341
+      ],
+      [
+        797,
+        341
+      ]
+    ],
+    "approach": [
+      792,
+      518
+    ],
+    "facing": "up",
+    "pose": "sit-chair",
+    "masks": [
+      "chair-back"
+    ],
+    "activity": "desk",
+    "anchor": "desk-seat",
+    "behavior": "Open or archive a letter.",
+    "states": [
+      "unread",
+      "read"
+    ]
+  },
+  {
+    "id": "study-notebook",
+    "polygon": [
+      [
+        768,
+        344
+      ],
+      [
+        830,
+        344
+      ],
+      [
+        830,
+        360
+      ],
+      [
+        768,
+        360
+      ]
+    ],
+    "approach": [
+      792,
+      518
+    ],
+    "facing": "up",
+    "pose": "sit-chair",
+    "masks": [
+      "chair-back"
+    ],
+    "activity": "desk",
+    "anchor": "desk-seat",
+    "behavior": "Open a fresh page and record study progress.",
+    "states": [
+      "page-selected"
+    ]
+  },
+  {
+    "id": "pencil-cup",
+    "polygon": [
+      [
+        667,
+        262
+      ],
+      [
+        704,
+        262
+      ],
+      [
+        704,
+        317
+      ],
+      [
+        667,
+        317
+      ]
+    ],
+    "approach": [
+      792,
+      518
+    ],
+    "facing": "up",
+    "pose": "idle",
+    "masks": [],
+    "activity": "desk",
+    "anchor": null,
+    "behavior": "Choose a writing tool.",
+    "states": [
+      "pencil",
+      "pen"
+    ]
+  },
+  {
+    "id": "brass-desk-lamp",
+    "polygon": [
+      [
+        877,
+        242
+      ],
+      [
+        952,
+        242
+      ],
+      [
+        952,
+        344
+      ],
+      [
+        877,
+        344
+      ]
+    ],
+    "approach": [
+      792,
+      518
+    ],
+    "facing": "up",
+    "pose": "idle",
+    "masks": [],
+    "activity": "desk",
+    "anchor": null,
+    "behavior": "Switch the task light.",
+    "states": [
+      "on",
+      "off"
+    ]
+  },
+  {
+    "id": "desk-drawers",
+    "polygon": [
+      [
+        832,
+        368
+      ],
+      [
+        918,
+        368
+      ],
+      [
+        918,
+        462
+      ],
+      [
+        832,
+        462
+      ]
+    ],
+    "approach": [
+      792,
+      518
+    ],
+    "facing": "up",
+    "pose": "idle",
+    "masks": [],
+    "activity": null,
+    "anchor": null,
+    "behavior": "Select a drawer and inspect its contents.",
+    "states": [
+      "closed",
+      "open"
+    ]
+  },
+  {
+    "id": "desk-bouquet",
+    "polygon": [
+      [
+        824,
+        226
+      ],
+      [
+        910,
+        226
+      ],
+      [
+        910,
+        322
+      ],
+      [
+        824,
+        322
+      ]
+    ],
+    "approach": [
+      826,
+      520
+    ],
+    "facing": "up",
+    "pose": "idle",
+    "masks": [],
+    "activity": null,
+    "anchor": null,
+    "behavior": "Refresh water in the flower vase.",
+    "states": [
+      "fresh"
+    ]
+  },
+  {
+    "id": "wardrobe-doors",
+    "polygon": [
+      [
+        336,
+        174
+      ],
+      [
+        443,
+        174
+      ],
+      [
+        443,
+        472
+      ],
+      [
+        336,
+        472
+      ]
+    ],
+    "approach": [
+      384,
+      608
+    ],
+    "facing": "up-left",
+    "pose": "idle",
+    "masks": [],
+    "activity": "wardrobe",
+    "anchor": null,
+    "behavior": "Select an available outfit.",
+    "states": [
+      "outfit-id"
+    ]
+  },
+  {
+    "id": "wardrobe-drawer",
+    "polygon": [
+      [
+        326,
+        458
+      ],
+      [
+        419,
+        458
+      ],
+      [
+        419,
+        522
+      ],
+      [
+        326,
+        522
+      ]
+    ],
+    "approach": [
+      384,
+      608
+    ],
+    "facing": "up-left",
+    "pose": "idle",
+    "masks": [],
+    "activity": "wardrobe",
+    "anchor": null,
+    "behavior": "Inspect stored accessories.",
+    "states": [
+      "closed",
+      "open"
+    ]
+  },
+  {
+    "id": "keepsake-trunk",
+    "polygon": [
+      [
+        294,
+        13
+      ],
+      [
+        418,
+        13
+      ],
+      [
+        418,
+        93
+      ],
+      [
+        294,
+        93
+      ]
+    ],
+    "approach": [
+      384,
+      608
+    ],
+    "facing": "up-left",
+    "pose": "idle",
+    "masks": [],
+    "activity": "wardrobe",
+    "anchor": null,
+    "behavior": "Browse the wardrobe-top keepsake collection.",
+    "states": [
+      "viewed"
+    ]
+  },
+  {
+    "id": "oval-mirror",
+    "polygon": [
+      [
+        1155,
+        83
+      ],
+      [
+        1269,
+        83
+      ],
+      [
+        1269,
+        272
+      ],
+      [
+        1155,
+        272
+      ]
+    ],
+    "approach": [
+      1066,
+      533
+    ],
+    "facing": "up",
+    "pose": "idle",
+    "masks": [],
+    "activity": "vanity",
+    "anchor": null,
+    "behavior": "Open the mirror activity.",
+    "states": [
+      "mirror-active"
+    ]
+  },
+  {
+    "id": "makeup-palette",
+    "polygon": [
+      [
+        1163,
+        291
+      ],
+      [
+        1218,
+        291
+      ],
+      [
+        1218,
+        326
+      ],
+      [
+        1163,
+        326
+      ]
+    ],
+    "approach": [
+      1066,
+      533
+    ],
+    "facing": "up",
+    "pose": "idle",
+    "masks": [],
+    "activity": "vanity",
+    "anchor": null,
+    "behavior": "Choose a palette and makeup look.",
+    "states": [
+      "look-selected"
+    ]
+  },
+  {
+    "id": "perfume-bottle",
+    "polygon": [
+      [
+        1219,
+        264
+      ],
+      [
+        1264,
+        264
+      ],
+      [
+        1264,
+        330
+      ],
+      [
+        1219,
+        330
+      ]
+    ],
+    "approach": [
+      1066,
+      533
+    ],
+    "facing": "up",
+    "pose": "idle",
+    "masks": [],
+    "activity": "vanity",
+    "anchor": null,
+    "behavior": "Choose a scent.",
+    "states": [
+      "scent-selected"
+    ]
+  },
+  {
+    "id": "vanity-brushes",
+    "polygon": [
+      [
+        1106,
+        221
+      ],
+      [
+        1158,
+        221
+      ],
+      [
+        1158,
+        296
+      ],
+      [
+        1106,
+        296
+      ]
+    ],
+    "approach": [
+      1066,
+      533
+    ],
+    "facing": "up",
+    "pose": "idle",
+    "masks": [],
+    "activity": "vanity",
+    "anchor": null,
+    "behavior": "Choose a brush for the vanity activity.",
+    "states": [
+      "brush-selected"
+    ]
+  },
+  {
+    "id": "window-view",
+    "polygon": [
+      [
+        653,
+        46
+      ],
+      [
+        907,
+        46
+      ],
+      [
+        907,
+        216
+      ],
+      [
+        653,
+        216
+      ]
+    ],
+    "approach": [
+      826,
+      520
+    ],
+    "facing": "up",
+    "pose": "idle",
+    "masks": [],
+    "activity": "window",
+    "anchor": null,
+    "behavior": "Relax and inspect the tropical garden view.",
+    "states": [
+      "relaxing"
+    ]
+  },
+  {
+    "id": "tied-curtain",
+    "polygon": [
+      [
+        970,
+        176
+      ],
+      [
+        1018,
+        176
+      ],
+      [
+        1018,
+        323
+      ],
+      [
+        970,
+        323
+      ]
+    ],
+    "approach": [
+      826,
+      520
+    ],
+    "facing": "up",
+    "pose": "idle",
+    "masks": [],
+    "activity": "window",
+    "anchor": null,
+    "behavior": "Change the curtain setting.",
+    "states": [
+      "tied",
+      "loose"
+    ]
+  },
+  {
+    "id": "palm",
+    "polygon": [
+      [
+        461,
+        310
+      ],
+      [
+        541,
+        310
+      ],
+      [
+        541,
+        395
+      ],
+      [
+        461,
+        395
+      ]
+    ],
+    "approach": [
+      384,
+      608
+    ],
+    "facing": "up-right",
+    "pose": "idle",
+    "masks": [],
+    "activity": null,
+    "anchor": null,
+    "behavior": "Water the palm and track watering time.",
+    "states": [
+      "watered"
+    ]
+  },
+  {
+    "id": "fern",
+    "polygon": [
+      [
+        22,
+        710
+      ],
+      [
+        138,
+        710
+      ],
+      [
+        138,
+        840
+      ],
+      [
+        22,
+        840
+      ]
+    ],
+    "approach": [
+      240,
+      746
+    ],
+    "facing": "left",
+    "pose": "idle",
+    "masks": [
+      "fern"
+    ],
+    "activity": null,
+    "anchor": null,
+    "behavior": "Check the foreground fern and water it.",
+    "states": [
+      "watered"
+    ]
+  },
+  {
+    "id": "cat-play",
+    "polygon": [
+      [
+        664,
+        742
+      ],
+      [
+        741,
+        742
+      ],
+      [
+        741,
+        798
+      ],
+      [
+        664,
+        798
+      ]
+    ],
+    "approach": [
+      624,
+      787
+    ],
+    "facing": "right",
+    "pose": "pet-cat",
+    "masks": [],
+    "activity": "cat",
+    "anchor": "cat-contact",
+    "behavior": "Approach the cat at its play station and pet it.",
+    "states": [
+      "petted"
+    ]
+  },
+  {
+    "id": "braided-rug",
+    "polygon": [
+      [
+        589,
+        677
+      ],
+      [
+        741,
+        677
+      ],
+      [
+        741,
+        739
+      ],
+      [
+        589,
+        739
+      ]
+    ],
+    "approach": [
+      624,
+      787
+    ],
+    "facing": "right",
+    "pose": "sit-ground",
+    "masks": [],
+    "activity": null,
+    "anchor": "floor",
+    "behavior": "Sit on the rug for a quiet break.",
+    "states": [
+      "seated"
+    ]
+  },
+  {
+    "id": "travel-chest",
+    "polygon": [
+      [
+        149,
+        883
+      ],
+      [
+        331,
+        883
+      ],
+      [
+        331,
+        974
+      ],
+      [
+        149,
+        974
+      ]
+    ],
+    "approach": [
+      416,
+      877
+    ],
+    "facing": "left",
+    "pose": "idle",
+    "masks": [
+      "trunk"
+    ],
+    "activity": null,
+    "anchor": null,
+    "behavior": "Browse stored travel keepsakes.",
+    "states": [
+      "closed",
+      "open"
+    ]
+  },
+  {
+    "id": "hidden-note",
+    "polygon": [
+      [
+        179,
+        867
+      ],
+      [
+        237,
+        867
+      ],
+      [
+        237,
+        890
+      ],
+      [
+        179,
+        890
+      ]
+    ],
+    "approach": [
+      416,
+      877
+    ],
+    "facing": "down",
+    "pose": "read",
+    "masks": [],
+    "activity": null,
+    "anchor": "chest-reading",
+    "behavior": "Discover the note tucked beneath the travel books.",
+    "states": [
+      "undiscovered",
+      "found"
+    ]
+  },
+  {
+    "id": "model-boat",
+    "polygon": [
+      [
+        1384,
+        88
+      ],
+      [
+        1512,
+        88
+      ],
+      [
+        1512,
+        178
+      ],
+      [
+        1384,
+        178
+      ]
+    ],
+    "approach": [
+      1093,
+      546
+    ],
+    "facing": "up",
+    "pose": "idle",
+    "masks": [],
+    "activity": null,
+    "anchor": null,
+    "behavior": "Inspect the miniature sailboat.",
+    "states": [
+      "inspected"
+    ]
+  },
+  {
+    "id": "bedroom-door",
+    "polygon": [
+      [
+        86,
+        227
+      ],
+      [
+        203,
+        227
+      ],
+      [
+        203,
+        594
+      ],
+      [
+        86,
+        594
+      ]
+    ],
+    "approach": [
+      242,
+      683
+    ],
+    "facing": "up-left",
+    "pose": "idle",
+    "masks": [
+      "door-jamb"
+    ],
+    "activity": null,
+    "anchor": null,
+    "behavior": "Request transition to the future home hall.",
+    "states": [
+      "closed",
+      "transition-pending"
+    ]
+  }
+]

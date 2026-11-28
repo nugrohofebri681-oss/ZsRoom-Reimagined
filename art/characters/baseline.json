@@ -1,0 +1,11 @@
+{
+  "version":"p0b-1",
+  "authorized_by":"Project owner via P0-B + P1 directive",
+  "authorized_date":"2026-11-28",
+  "source_commit":"64431bd52c9d40a4f78ad4d2a506e0710afd2893",
+  "original_bible_archival":"pending original image file",
+  "characters":{
+    "zila":{"accepted":"art/characters/zila/review-v1","standing_px":155,"crown_to_chin_heads":3.76,"foot_pivot":[64,174]},
+    "zs":{"accepted":"art/characters/zs/review-v1","standing_px":160,"crown_to_chin_heads":3.88,"foot_pivot":[64,174]}
+  }
+}

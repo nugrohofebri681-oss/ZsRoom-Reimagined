@@ -1,0 +1,195 @@
+{
+  "id": "W01",
+  "status": "preliminary compressed fictional geography",
+  "image": "overview.webp",
+  "dimensions": [
+    1536,
+    1024
+  ],
+  "nodes": [
+    {
+      "id": "house",
+      "name": "Zila\u2019s fictional home",
+      "xy": [
+        166,
+        467
+      ]
+    },
+    {
+      "id": "lanes",
+      "name": "Residential lanes",
+      "xy": [
+        371,
+        475
+      ]
+    },
+    {
+      "id": "park",
+      "name": "Pond park",
+      "xy": [
+        246,
+        853
+      ]
+    },
+    {
+      "id": "market",
+      "name": "Commercial street",
+      "xy": [
+        669,
+        454
+      ]
+    },
+    {
+      "id": "store",
+      "name": "Convenience store",
+      "xy": [
+        610,
+        658
+      ]
+    },
+    {
+      "id": "dimsum",
+      "name": "Dimsum shop",
+      "xy": [
+        642,
+        546
+      ]
+    },
+    {
+      "id": "warkop",
+      "name": "Warkop",
+      "xy": [
+        726,
+        485
+      ]
+    },
+    {
+      "id": "dessert",
+      "name": "Dessert shop",
+      "xy": [
+        749,
+        363
+      ]
+    },
+    {
+      "id": "mall",
+      "name": "Mall entrance",
+      "xy": [
+        1194,
+        458
+      ]
+    },
+    {
+      "id": "campus",
+      "name": "Campus gate",
+      "xy": [
+        1278,
+        878
+      ]
+    },
+    {
+      "id": "quad",
+      "name": "Campus quad",
+      "xy": [
+        1262,
+        712
+      ]
+    },
+    {
+      "id": "coast",
+      "name": "Coastal promenade",
+      "xy": [
+        1291,
+        259
+      ]
+    },
+    {
+      "id": "beach",
+      "name": "Beach access",
+      "xy": [
+        1451,
+        155
+      ]
+    },
+    {
+      "id": "harbor",
+      "name": "Harbor lane",
+      "xy": [
+        466,
+        123
+      ]
+    }
+  ],
+  "links": [
+    {
+      "a": "house",
+      "b": "lanes",
+      "via": "garden alley"
+    },
+    {
+      "a": "lanes",
+      "b": "park",
+      "via": "pond footpath"
+    },
+    {
+      "a": "lanes",
+      "b": "market",
+      "via": "canal bridge"
+    },
+    {
+      "a": "park",
+      "b": "store",
+      "via": "southern lane"
+    },
+    {
+      "a": "store",
+      "b": "dimsum",
+      "via": "market lane"
+    },
+    {
+      "a": "dimsum",
+      "b": "market",
+      "via": "awnings"
+    },
+    {
+      "a": "market",
+      "b": "warkop",
+      "via": "market lane"
+    },
+    {
+      "a": "warkop",
+      "b": "dessert",
+      "via": "shopping bend"
+    },
+    {
+      "a": "dessert",
+      "b": "mall",
+      "via": "boulevard"
+    },
+    {
+      "a": "mall",
+      "b": "campus",
+      "via": "eastern loop"
+    },
+    {
+      "a": "campus",
+      "b": "quad",
+      "via": "gate path"
+    },
+    {
+      "a": "mall",
+      "b": "coast",
+      "via": "coastal boulevard"
+    },
+    {
+      "a": "coast",
+      "b": "beach",
+      "via": "promenade"
+    },
+    {
+      "a": "market",
+      "b": "harbor",
+      "via": "north lanes"
+    }
+  ]
+}

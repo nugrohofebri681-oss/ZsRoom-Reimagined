@@ -18,3 +18,13 @@
 **Rejected.** Zila attempt 01 introduced a dark waistcoat-like layer and lost the front skirt buttons. Preserve only as rejection evidence. The correction was conditioned on the original reference.
 
 Exact original image bytes remain outstanding. Head/chin and shoulder landmarks are estimates, influenced by hair and clothing. Size QA does not adjudicate facial likeness, exact palette matching or suitability for motion. Only neutral standing directions were tested.
+
+## P0-B + P1 verification
+
+The twelve P0-A standing frames pass the original validator. The owner accepted their measured proportions. Four directions × four walk frames per actor give 32 walking frames. Each actor has 12 additional pose frames, including a two-frame leftward run. Idle uses the original directional sheets. The world-view cat has six frames covering five states.
+
+The 1536 × 1024 room passes the asset validator. All 32 interaction approaches belong to the spawn's connected free-floor component after subtracting blocking footprints. All eight foreground masks match the underlying decoded runtime RGB pixel for pixel at their declared origins. The 2× motion atlas rectangles and pivots agree with the canonical records. All six activity WebPs decode at scene resolution. These checks cover data and compositing; gameplay behavior and device performance require the engine integration.
+
+Both actors were visually inspected at the door, wardrobe, desk, chair and bed. Pose proofs show the chair slats crossing the seated torso, legs hanging over the front of the bed, and the blanket hiding the feet of the sleeping actor. The chair is pulled out, so the world-view seated hands rest below the keyboard. The immersive desk view handles laptop interaction. The alternate angles preserve major furnishings and motifs. Small decoration placement, light and curtain details vary. An early bedtime view duplicated the bed in the distance; the delivered close shot removes that ambiguity. The cat activity was corrected to match the sprite's maroon bow and bell.
+
+[Both actors in the room](../art/scenes/W01/home/bedroom/qa/occupied.jpg) · [Zila poses](../art/scenes/W01/home/bedroom/qa/poses-zila.jpg) · [Zs poses](../art/scenes/W01/home/bedroom/qa/poses-zs.jpg) · [Navigation proof](../art/scenes/W01/home/bedroom/qa/navigation.jpg) · [Technical results](../art/scenes/W01/home/bedroom/qa/validation.json)

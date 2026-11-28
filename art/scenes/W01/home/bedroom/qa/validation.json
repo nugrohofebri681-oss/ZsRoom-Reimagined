@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "dimensions": [
+    1536,
+    1024
+  ],
+  "interactions": 32,
+  "reachable_approaches": 32,
+  "registered_masks": 8,
+  "activity_illustrations": 6,
+  "actors": 2,
+  "walk_frames_per_actor": 16,
+  "pose_frames_per_actor": 12,
+  "standing_heights": [
+    155,
+    160
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "desk-seat": {
+    "position": [
+      691,
+      451
+    ],
+    "pose": "sit-chair",
+    "facing": "up-right",
+    "masks": [
+      "desk-lip",
+      "chair-back"
+    ]
+  },
+  "desk-hands": {
+    "position": [
+      690,
+      448
+    ],
+    "pose": "sit-chair",
+    "facing": "up-right",
+    "masks": [
+      "desk-lip",
+      "chair-back"
+    ]
+  },
+  "bed-seat": {
+    "position": [
+      1074,
+      715
+    ],
+    "pose": "sit-bed",
+    "facing": "down",
+    "masks": []
+  },
+  "pillow": {
+    "position": [
+      1384,
+      528
+    ],
+    "pose": "sleep",
+    "facing": "up-right",
+    "masks": [
+      "blanket",
+      "bed-foot"
+    ],
+    "flip_x": true,
+    "rotation_degrees_ccw": 30
+  },
+  "floor": {
+    "position": [
+      667,
+      746
+    ],
+    "pose": "sit-ground",
+    "facing": "down",
+    "masks": []
+  },
+  "cat-contact": {
+    "position": [
+      662,
+      760
+    ],
+    "pose": "pet-cat",
+    "facing": "right",
+    "masks": []
+  },
+  "chest-reading": {
+    "position": [
+      416,
+      877
+    ],
+    "pose": "read",
+    "facing": "down",
+    "masks": []
+  }
+}

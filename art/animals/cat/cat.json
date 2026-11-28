@@ -1,0 +1,139 @@
+{
+  "atlas": "cat.png",
+  "units": "canonical pixels",
+  "frames": [
+    {
+      "id": "idle",
+      "pivot": [
+        16,
+        30
+      ],
+      "source_bounds": [
+        47,
+        42,
+        443,
+        427
+      ],
+      "rect": [
+        2,
+        2,
+        31,
+        30
+      ]
+    },
+    {
+      "id": "stride",
+      "pivot": [
+        18,
+        29
+      ],
+      "source_bounds": [
+        500,
+        56,
+        981,
+        425
+      ],
+      "rect": [
+        44,
+        2,
+        38,
+        29
+      ]
+    },
+    {
+      "id": "pass",
+      "pivot": [
+        20,
+        29
+      ],
+      "source_bounds": [
+        1043,
+        59,
+        1497,
+        429
+      ],
+      "rect": [
+        86,
+        2,
+        35,
+        29
+      ]
+    },
+    {
+      "id": "sit",
+      "pivot": [
+        16,
+        35
+      ],
+      "source_bounds": [
+        75,
+        497,
+        407,
+        945
+      ],
+      "rect": [
+        2,
+        41,
+        26,
+        35
+      ]
+    },
+    {
+      "id": "sleep",
+      "pivot": [
+        22,
+        21
+      ],
+      "source_bounds": [
+        521,
+        641,
+        943,
+        909
+      ],
+      "rect": [
+        44,
+        41,
+        33,
+        21
+      ]
+    },
+    {
+      "id": "petted",
+      "pivot": [
+        18,
+        35
+      ],
+      "source_bounds": [
+        1083,
+        498,
+        1440,
+        946
+      ],
+      "rect": [
+        86,
+        41,
+        28,
+        35
+      ]
+    }
+  ],
+  "states": {
+    "idle": [
+      "idle"
+    ],
+    "walk": [
+      "stride",
+      "pass"
+    ],
+    "sit": [
+      "sit"
+    ],
+    "sleep": [
+      "sleep"
+    ],
+    "petted": [
+      "petted"
+    ]
+  },
+  "walk_ms": 200
+}

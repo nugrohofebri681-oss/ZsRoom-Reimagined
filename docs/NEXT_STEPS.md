@@ -1,3 +1,3 @@
-# Owner review
+# Next integration task
 
-Review the original-size turnarounds and paired standing proof. Decide whether Zila's hair volume, bow height, cardigan pockets and face scale need another correction. Check Zs's face and hair against the approved panel. Supply the original Bible PNG for lossless archival and repeatable landmark measurement. Record approval individually by asset ID and revision. Once both designs and the scale convention are accepted, use those masters for the first four-direction movement proof.
+Load the bedroom in Claude's movement and interaction implementation. Exercise all 32 approaches with touch input, including walking around the desk chair, seated entry, blanket layering and returning from each immersive view. Tune the travel speed against the four-frame walk loops on device. Keep the hall transition gated until the next home scene is present. Optional follow-on artwork includes lamp/curtain state changes and additional running directions.
