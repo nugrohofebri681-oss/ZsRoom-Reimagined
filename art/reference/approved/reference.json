@@ -1,0 +1,18 @@
+{
+  "id": "REF-CHAR-WORLD-001",
+  "version": "1.0",
+  "approval": "user-approved in production directive",
+  "registration_date": "2026-11-28",
+  "source": "Character & World Scale Bible v1, supplied inline with the P0-A request",
+  "original_file": null,
+  "original_sha256": null,
+  "availability": "Visible in conversation and accessible to reference-conditioned image generation. Only the separate text brief was mounted as a file. Await original image bytes for archival registration.",
+  "displayed_reference_px": [1448,1086],
+  "front_landmark_estimates": {
+    "method": "Manual estimates in the displayed upper turnaround panel, top-left origin. Hair crown, lower chin, shoe baseline. Allow several pixels for fringe and ink. These are not measurements of an archived source.",
+    "zila_y": [155,218,373],
+    "zs_y": [144,204,373]
+  },
+  "fictional_height_cm": {"zila":155,"zs":160},
+  "printed_head_ratios": {"zila":4.6,"zs":4.7}
+}

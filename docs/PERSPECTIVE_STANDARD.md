@@ -1,0 +1,3 @@
+# Camera and layering
+
+Test a parallel elevated three-quarter camera, 30° above ground, with upright verticals and no distance-based sprite scaling. The master turns describe identity and direction. Their elevation still needs comparison in a later world-view proof. Rightward ground movement increases image x, movement toward camera increases image y, upright height decreases image y. Use a foot pivot at the center of the supporting stance. Sort standing actors by ground contact and use registered local foreground masks for furniture. In the first room proof, test light from upper left with cast shadows away from the window. Lighting is provisional.

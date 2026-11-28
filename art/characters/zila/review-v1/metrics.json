@@ -1,0 +1,122 @@
+{
+  "id": "zila",
+  "version": 1,
+  "status": "REVIEW",
+  "source_dimensions": [
+    1199,
+    1312
+  ],
+  "frame": [
+    128,
+    192
+  ],
+  "pivot": [
+    64,
+    174
+  ],
+  "height_cm": 155,
+  "views": [
+    {
+      "view": "front",
+      "source_bounds": [
+        111,
+        21,
+        350,
+        623
+      ],
+      "scale": 0.2574750830564784,
+      "bounds": [
+        32,
+        19,
+        94,
+        174
+      ],
+      "file": "front.png"
+    },
+    {
+      "view": "left",
+      "source_bounds": [
+        497,
+        23,
+        709,
+        622
+      ],
+      "scale": 0.2587646076794658,
+      "bounds": [
+        45,
+        19,
+        100,
+        174
+      ],
+      "file": "left.png"
+    },
+    {
+      "view": "back",
+      "source_bounds": [
+        855,
+        22,
+        1083,
+        622
+      ],
+      "scale": 0.25833333333333336,
+      "bounds": [
+        34,
+        19,
+        93,
+        174
+      ],
+      "file": "back.png"
+    },
+    {
+      "view": "right",
+      "source_bounds": [
+        108,
+        675,
+        315,
+        1277
+      ],
+      "scale": 0.2574750830564784,
+      "bounds": [
+        28,
+        19,
+        81,
+        174
+      ],
+      "file": "right.png"
+    },
+    {
+      "view": "front-three-quarter",
+      "source_bounds": [
+        495,
+        673,
+        715,
+        1279
+      ],
+      "scale": 0.25577557755775576,
+      "bounds": [
+        44,
+        19,
+        100,
+        174
+      ],
+      "file": "front-three-quarter.png"
+    },
+    {
+      "view": "rear-three-quarter",
+      "source_bounds": [
+        857,
+        675,
+        1065,
+        1278
+      ],
+      "scale": 0.2570480928689884,
+      "bounds": [
+        34,
+        19,
+        87,
+        174
+      ],
+      "file": "rear-three-quarter.png"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "file": "art/characters/zila/review-v1/back.png",
+    "bytes": 16715,
+    "sha256": "24ba6335879981185869d28d0d5e0d9662b021d0f7e35f9e40fad762c7a4b7a1",
+    "dimensions": [
+      128,
+      192
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "file": "art/characters/zila/review-v1/front-three-quarter.png",
+    "bytes": 18015,
+    "sha256": "2ccf8475499fe5279cb88c5753d72c0231dbe7e4df071fb452eb643d55c8f00c",
+    "dimensions": [
+      128,
+      192
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "file": "art/characters/zila/review-v1/front.png",
+    "bytes": 18599,
+    "sha256": "387457f0b394a6f9bf9616f77339bca6d3c35cb3866a80a2221fe7f88fba0058",
+    "dimensions": [
+      128,
+      192
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "file": "art/characters/zila/review-v1/left.png",
+    "bytes": 15377,
+    "sha256": "a113dd9649d30df5660c70d5f1712d6563ade1cf9a9ba6d721265b7902cd2cc2",
+    "dimensions": [
+      128,
+      192
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "file": "art/characters/zila/review-v1/rear-three-quarter.png",
+    "bytes": 15903,
+    "sha256": "fc643323855c0b735a8b5157cf40fb88f9746b6583a5e8761988a5a3f2a857dc",
+    "dimensions": [
+      128,
+      192
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "file": "art/characters/zila/review-v1/right.png",
+    "bytes": 14907,
+    "sha256": "462aa01dd18040b6cdd9d16486083c45ac9b1b5afb6a2b11a01eb3458f83149c",
+    "dimensions": [
+      128,
+      192
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "file": "art/characters/zila/review-v1/turnaround.png",
+    "bytes": 1172540,
+    "sha256": "ede76b25b637eb6e82dff708cb1f79df25aafa62517124787afde58e34fd24b3",
+    "dimensions": [
+      1199,
+      1312
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "file": "art/characters/zs/review-v1/back.png",
+    "bytes": 18307,
+    "sha256": "46c510dd36cb3d66591abc6d1fcf239e74b97b36dfd1b2371812510f361eed42",
+    "dimensions": [
+      128,
+      192
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "file": "art/characters/zs/review-v1/front-three-quarter.png",
+    "bytes": 19089,
+    "sha256": "ce55b4b18313c3dba3d6f6816fd4cbefeb7f65fc7dcb44d1a2c86fae920f1154",
+    "dimensions": [
+      128,
+      192
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "file": "art/characters/zs/review-v1/front.png",
+    "bytes": 19879,
+    "sha256": "9866489fde209e2edafd92c2719a35adb56a5364fae5e2cec038c0648787efb8",
+    "dimensions": [
+      128,
+      192
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "file": "art/characters/zs/review-v1/left.png",
+    "bytes": 15015,
+    "sha256": "010c0efcc58a666f7df9b60a4ecaeea6fdf85f7381a5886201951e386c6a803c",
+    "dimensions": [
+      128,
+      192
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "file": "art/characters/zs/review-v1/rear-three-quarter.png",
+    "bytes": 17458,
+    "sha256": "afccd165f1c34d907a06f16b7b92478f504a146b071183525398961aeef918ee",
+    "dimensions": [
+      128,
+      192
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "file": "art/characters/zs/review-v1/right.png",
+    "bytes": 15280,
+    "sha256": "970a7d740583f0acf7ca5671a1f9bd016e90c85739b43f01a6df5a9442ebce2e",
+    "dimensions": [
+      128,
+      192
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "file": "art/characters/zs/review-v1/turnaround.png",
+    "bytes": 1633940,
+    "sha256": "d87396328222a069e57cd7904c4899e6036cffa78c279eebcd21ac9dca969ed2",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "file": "art/reference/rejected/zila-attempt-01.png",
+    "bytes": 1653300,
+    "sha256": "7185e1e65e56aa64f9e7cf584b29a1d23a8a36b5bd17bdbe7cdb8c1860463be9",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA"
+  },
+  {
+    "file": "qa/standing-scale.png",
+    "bytes": 160525,
+    "sha256": "5c797a63ee1c1c156d34e353e60582a975a3ad42c95f9163c825d1dfb0806438",
+    "dimensions": [
+      640,
+      560
+    ],
+    "mode": "RGB"
+  },
+  {
+    "file": "qa/turnarounds.png",
+    "bytes": 373861,
+    "sha256": "2d2c0662e03fe65166798ccdbf8cb4c8f988aaa0936e01b2a0c9f163e167bdb0",
+    "dimensions": [
+      1320,
+      740
+    ],
+    "mode": "RGB"
+  }
+]

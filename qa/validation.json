@@ -1,0 +1,165 @@
+{
+  "technical": "PASS",
+  "artistic": "REVIEW",
+  "relative_height": 1.032258064516129,
+  "actors": [
+    {
+      "actor": "zila",
+      "technical": "PASS",
+      "issues": [],
+      "views": [
+        {
+          "view": "front",
+          "width": 62,
+          "height": 155,
+          "mean_rgb": [
+            112.1,
+            79.8,
+            72.8
+          ],
+          "source_height": 602
+        },
+        {
+          "view": "left",
+          "width": 55,
+          "height": 155,
+          "mean_rgb": [
+            102.2,
+            69.4,
+            62.8
+          ],
+          "source_height": 599
+        },
+        {
+          "view": "back",
+          "width": 59,
+          "height": 155,
+          "mean_rgb": [
+            96.3,
+            63.5,
+            57.2
+          ],
+          "source_height": 600
+        },
+        {
+          "view": "right",
+          "width": 53,
+          "height": 155,
+          "mean_rgb": [
+            101.6,
+            69.3,
+            62.6
+          ],
+          "source_height": 602
+        },
+        {
+          "view": "front-three-quarter",
+          "width": 56,
+          "height": 155,
+          "mean_rgb": [
+            112.0,
+            79.4,
+            72.0
+          ],
+          "source_height": 606
+        },
+        {
+          "view": "rear-three-quarter",
+          "width": 53,
+          "height": 155,
+          "mean_rgb": [
+            101.4,
+            67.5,
+            60.9
+          ],
+          "source_height": 603
+        }
+      ],
+      "front_head_ratio": 3.76,
+      "shoulder_span_px_at_runtime": 31.7,
+      "raw_height_spread_pct": 1.16,
+      "max_mean_color_delta": 16.3,
+      "palette_screen": "PASS",
+      "artistic": "REVIEW"
+    },
+    {
+      "actor": "zs",
+      "technical": "PASS",
+      "issues": [],
+      "views": [
+        {
+          "view": "front",
+          "width": 57,
+          "height": 160,
+          "mean_rgb": [
+            113.9,
+            84.1,
+            72.2
+          ],
+          "source_height": 473
+        },
+        {
+          "view": "left",
+          "width": 47,
+          "height": 160,
+          "mean_rgb": [
+            107.8,
+            77.7,
+            66.2
+          ],
+          "source_height": 471
+        },
+        {
+          "view": "back",
+          "width": 58,
+          "height": 160,
+          "mean_rgb": [
+            98.6,
+            70.0,
+            61.7
+          ],
+          "source_height": 472
+        },
+        {
+          "view": "right",
+          "width": 48,
+          "height": 160,
+          "mean_rgb": [
+            106.8,
+            77.3,
+            66.3
+          ],
+          "source_height": 468
+        },
+        {
+          "view": "front-three-quarter",
+          "width": 51,
+          "height": 160,
+          "mean_rgb": [
+            114.9,
+            84.7,
+            72.4
+          ],
+          "source_height": 475
+        },
+        {
+          "view": "rear-three-quarter",
+          "width": 50,
+          "height": 160,
+          "mean_rgb": [
+            101.5,
+            72.4,
+            62.9
+          ],
+          "source_height": 470
+        }
+      ],
+      "front_head_ratio": 3.88,
+      "shoulder_span_px_at_runtime": 37.9,
+      "raw_height_spread_pct": 1.48,
+      "max_mean_color_delta": 15.3,
+      "palette_screen": "PASS",
+      "artistic": "REVIEW"
+    }
+  ]
+}
