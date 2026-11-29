@@ -1,6 +1,8 @@
 # Asset Requirements — OG+ Hybrid HD2D
 
-Batch 00 status: **no assets produced** (by design). This file defines what *may* be produced in later batches and what already exists, so that mass production does not start before it is needed.
+Batch 00 status: **no assets produced** (by design).
+
+> **Batch 01A update:** the technical format for every new map and asset (sizes, coordinates, collision, hotspots, spawns, foreground masks, overlays, items) is now defined in `MAP_ASSET_CONTRACT.md`, which takes precedence over the file conventions below. The batch numbers in §3 follow the updated `GAMEPLAY_ROADMAP.md`: the expanded house is Batch 02 (art by Codex), and inventory and customisation are Batch 03. This file defines what *may* be produced in later batches and what already exists, so that mass production does not start before it is needed.
 
 ## 1. Existing assets (baseline inventory)
 

@@ -1,53 +1,68 @@
 # Gameplay Roadmap — ZsRoom Reimagined
 
-The baseline is `og-baseline` = `f9785bf` (verified identical to the live game). All work happens on `reimagined/og-hybrid` or branches cut from it. Every batch must keep every baseline feature in `OG_BASELINE_AUDIT.md §14` passing.
+**Direction (updated in Batch 01A):** grow ZsRoom OG into a larger premium HD-2D **life-simulation world**, not just polish the fixed-screen maps. The OG identity, characters, maps and stories stay and remain playable. New places are added as illustrated plates on the same Canvas 2D engine, with a follow camera, larger maps and real interactions.
 
-## Batch 00 — OG Foundation ✅ (this batch)
-- Duplicate and verify the original; create `og-baseline` and `reimagined/og-hybrid`.
-- Audit; art direction; roadmap; asset requirements; browser smoke tests (`qa/batch-00/`).
-- No new art and no gameplay changes.
+Baseline: `og-baseline` = `f9785bf` (verified identical to the live game; never modified). Every batch keeps the Batch 00 regression suite green and the OG maps pixel-identical (`qa/run-all.sh`).
 
-## Batch 01 — Engine groundwork (no visual change)
-Goal: make the OG+ Hybrid layers possible without changing how the game looks or plays.
-1. **Map registry**: wrap each existing map (`room`, `mixue`, `dimsum`, `jogja`, `sabang`, `bromo`) in one descriptor object; route `blocked/nearest/interact/update/render` through a single dispatcher. The old functions stay as the implementation, so this is a wrapper and not a rewrite.
-2. **Map data files**: move hard-coded rects, hotspots and spawns into `maps/<id>.json` without changing values (byte-for-byte identical behaviour).
-3. **Debug overlay** `?debug=1`: draw walkable bounds, solids, hotspots and feet box.
-4. **Polygon collision** support (point-in-polygon on the feet box corners) alongside rects; convert the room first.
-5. **Y-sorted draw list + foreground mask layer** support (empty at first).
-6. **Lazy asset loading per map**, with a loading state on the OTW transition. Target initial payload ≤ 5 MB.
-7. **Save unification**: a versioned `zila-save-v2` with a migrator that reads all 9 legacy keys (non-destructive: legacy keys are kept).
-8. Extend `qa/batch-00` into a regression suite that runs on every batch.
+## World structure
 
-Exit criteria: smoke suite green, screenshots pixel-identical to baseline at load (except the debug flag), initial payload measured.
+```
+World
+ ├─ Home region ............ Kamar Zila (OG) → expanded house (rooms, floors, yard)
+ ├─ Batuphat ............... streets, market, shops, beach
+ ├─ Lhokseumawe ............ city centre, campus/office, cafés, reservoir/park
+ ├─ OG destinations ........ Mixue, D'mentai, Jogja, Sabang, Bromo, Bali (kept as they are)
+ └─ Future cities .......... added region by region on the same contract
+```
 
-## Batch 02 — Room HD2D pass (first visible change)
-- Foreground masks for the room plate (desk chair, bed foot, plants, coffee table, door frame); collision tightened via polygons.
-- Door open/closed state overlay and its animation into the travel menu.
-- Lamp/window light overlays plus time-of-day grade tied to the painted clock.
-- **Functional room HUD**: real hotbar/inventory, clock and status aligned exactly over the painted frames (the plate is unchanged; the HTML/canvas sits on top).
+- A **region** is a set of world maps joined by `door` hotspots (spawns are named entry points). Long-distance travel keeps the OG travel menu and motor/flight transitions.
+- One map ≤ 16.7 MP decoded. Larger areas are split into several maps.
+- All maps follow `MAP_ASSET_CONTRACT.md` and load lazily, so the initial payload stays ≤ 5 MB however big the world grows.
 
-## Batch 03 — Inventory and customization
-- One inventory model (items, quantities, sources), shown in the hotbar.
-- Wardrobe paper-doll: clothes, bags and accessories as individual items layered on existing outfit bases; existing 8 outfits remain selectable.
-- Mixue/D'mentai purchases enter the inventory; the "carry" badge reads from it.
-- Makeup table: cosmetics as owned items; existing mini-game kept.
+## Batch 00 — OG Foundation ✅
+Duplicate, verify and audit the original; art direction; Batch 00 regression tests.
 
-## Batch 04 — Travel maps HD2D pass
-- Foreground masks and polygons for Mixue, D'mentai, Jogja, Sabang and Bromo.
-- Character density unification per `ART_DIRECTION.md §5`.
-- Ambient motion overlays (steam, water, lanterns) behind reduced-motion.
+## Batch 01A — Engine & expandable world foundation ✅
+Map registry and descriptors; world coordinates; follow camera (dead zone, look-ahead, smoothing, zoom, bounds); responsive viewport; polygon collision, walkable areas and stand points; y-sorting with plate-derived foreground masks; state overlays; hotspot interaction handlers (wardrobe, makeup, bed/seat, computer, cooking, door, NPC, pickup, minigame); lazy loading (13.46 → 4.68 MB); `zila-save-v2` with non-destructive migration; inventory; HTML HUD; debug overlay; dev test world; `MAP_ASSET_CONTRACT.md` and validator. Details: `ENGINE_ARCHITECTURE.md`, `BATCH_01A_REPORT.md`.
 
-## Batch 05 — Bali integration and polish
-- Port Bali into the main runtime once parity tests exist; until then keep the iframe.
-- Real service-worker caching (offline PWA), audio pass (optional music/SFX files), accessibility review.
+## Batch 01B — Engine hardening (parallel to house art)
+- Convert D'mentai, Jogja, Sabang and Bromo collision to data, with equivalence tests like the room's and Mixue's.
+- Real-device Safari/iOS and Android checks (touch, memory, decode limits); fix whatever they show.
+- Seated/lying pose system for `bed`/`seat` hotspots, using existing interaction art (`interaksi-*`, `aksi-*`).
+- Door state overlays with the first real door art; map-to-map door transitions (fade, spawn).
+- Audio manager (ambience per map, lazy, respects mute and reduced-motion settings).
+- Save UI: export/import, reset with confirmation.
 
-## Candidate new gameplay (after Batch 03, needs approval)
-- Kitchen/cooking interaction in the room or a new home area (ingredients and utensils as individual assets).
-- Computer apps beyond letters (e.g. photo gallery from the Bromo, Bali and Jogja albums).
-- Daily routine loop tied to the clock and status bars.
+## Batch 02 — Expanded house (first new world map) · art by Codex
+- Integrate Codex's house plates as world maps: Zila's room (OG art kept as the bedroom), corridor, living room, kitchen, bathroom, terrace/yard; floors joined by stairs/doors.
+- Foreground masks for tall furniture; collision polygons; hotspots for wardrobe, makeup table, bed, desk/PC, kitchen.
+- The OG room stays reachable exactly as it is; the house links to it through a door.
+- Acceptance: contract validator clean, ≤ 3 MB plates per map, camera follow, mobile controls, regression green.
 
-## Guardrails
-- No engine migration. Stay on Canvas 2D and static files.
-- No redesign of characters and no replacement of plates.
-- No force-push; the baseline branch is never committed to.
-- Each batch reports commit hashes, test results and before/after screenshots.
+## Batch 03 — Life-sim systems
+- **Inventory** UI on the HUD hotbar plus the bag (foundation exists); item sources and uses.
+- **Wardrobe customisation**: clothes, bags and accessories as items with paper-doll layers on the existing outfit bases (8 OG outfits stay selectable).
+- **Makeup table**: cosmetics as owned items; the OG makeup studio reused.
+- **Kitchen / cooking**: ingredients, recipes, utensils (cooking handler exists); eating uses the existing `eat` gesture art.
+- **Computer**: the OG letters plus new apps (photo album from the Bromo/Bali/Jogja photos, notes).
+- Day clock and routine (the HUD clock exists), mood/energy matching the painted status bars.
+
+## Batch 04 — Batuphat
+- Region maps: main street, traditional market, shops, coastline.
+- NPCs with conversations (npc handler), shop interactions (buy → inventory), collectibles.
+- Travel: from the house by motorbike (OG motor transition).
+
+## Batch 05 — Lhokseumawe
+- City centre, campus/work places, cafés, reservoir/park; larger multi-map region.
+- Story beats for Zila and Febri, minigames via `ZW.interactions.registerMinigame`.
+
+## Batch 06+ — Future cities and polish
+- Further Aceh cities and destinations added region by region (e.g. Banda Aceh), each on the same contract and loader.
+- Optional port of Bali into the main runtime once parity tests exist.
+- Offline PWA caching, accessibility pass, performance budget per region.
+
+## Guardrails (all batches)
+- No engine migration unless there is a real technical blocker; Canvas 2D + static files.
+- No redesign of original characters; no replacement of OG plates; no placeholder art in the playable game (dev scenes only behind `?dev=1`).
+- Architecture and furniture painted into plates; separate assets only for interaction, animation, customisation, inventory and gameplay.
+- No force-push; `og-baseline` is never committed to; each batch reports commits, test results and screenshots.
