@@ -1,0 +1,5 @@
+room {"map":"room","x":780,"y":585} {"map":"room","x":780,"y":585} {"w":1536,"h":1024,"same":true,"diffPixels":0,"maxChannelDelta":0}
+mixue {"map":"mixue","x":768,"y":900} {"map":"mixue","x":768,"y":900} {"w":1536,"h":1024,"same":true,"diffPixels":0,"maxChannelDelta":0}
+dimsum {"map":"dimsum","x":750,"y":373} {"map":"dimsum","x":750,"y":373} {"w":1536,"h":1024,"same":true,"diffPixels":0,"maxChannelDelta":0}
+jogja {"map":"jogja","x":770,"y":905} {"map":"jogja","x":770,"y":905} {"w":1536,"h":1024,"same":true,"diffPixels":0,"maxChannelDelta":0}
+sabang {"map":"sabang","x":770,"y":905} {"map":"sabang","x":770,"y":905} {"w":1536,"h":1024,"same":true,"diffPixels":0,"maxChannelDelta":0}

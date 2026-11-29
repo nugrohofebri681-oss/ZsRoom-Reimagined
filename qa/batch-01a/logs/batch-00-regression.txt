@@ -1,0 +1,130 @@
+=== t2
+click cat {"map":"room","x":828,"y":558,"pose":"stand","dialog":null,"travel":false,"busy":false} ui [ 'lBubble' ]
+  after close {"map":"room","x":828,"y":558,"pose":"stand","dialog":null,"travel":false,"busy":false}
+click wardrobe {"map":"room","x":972,"y":342,"pose":"stand","dialog":null,"travel":false,"busy":false} ui [ 'lBubble' ]
+  after close {"map":"room","x":972,"y":342,"pose":"stand","dialog":null,"travel":false,"busy":false}
+click vanity {"map":"room","x":972,"y":360,"pose":"stand","dialog":null,"travel":false,"busy":false} ui [ 'lBubble' ]
+  after close {"map":"room","x":972,"y":360,"pose":"stand","dialog":null,"travel":false,"busy":false}
+door {"map":"room","x":810,"y":666,"pose":"stand","dialog":null,"travel":true,"busy":false}
+destinations [
+  'room',   'mixue',
+  'dimsum', 'jogja',
+  'sabang', 'bromo',
+  'bali'
+]
+errors [] fails []
+=== t3
+mixue after 3.7s {"map":"mixue","x":768,"y":900,"travel":false,"busy":false,"dialog":false} buttons: vActivityBtn
+  settled {"map":"mixue","x":768,"y":900,"travel":false,"busy":false,"dialog":false}
+  walk right dx= 61
+  back {"map":"room","x":755,"y":740,"travel":false,"busy":false,"dialog":false}
+dimsum after 3.7s {"map":"dimsum","x":768,"y":900,"travel":false,"busy":false,"dialog":false} buttons: vActivityBtn
+  settled {"map":"dimsum","x":768,"y":900,"travel":false,"busy":false,"dialog":false}
+  walk right dx= 99
+  back {"map":"room","x":755,"y":740,"travel":false,"busy":false,"dialog":false}
+jogja after 82.4s {"map":"room","x":755,"y":740,"travel":false,"busy":false,"dialog":false} buttons: jLogBtn | jPauseBtn | jNext
+  settled {"map":"jogja","x":770,"y":905,"travel":false,"busy":false,"dialog":false}
+  walk right dx= 99
+  back {"map":"room","x":755,"y":740,"travel":false,"busy":false,"dialog":false}
+sabang after 82.3s {"map":"room","x":755,"y":740,"travel":false,"busy":false,"dialog":false} buttons: sLogBtn | sPauseBtn | sNext
+  settled {"map":"sabang","x":770,"y":905,"travel":false,"busy":false,"dialog":false}
+  walk right dx= 63
+  back {"map":"room","x":755,"y":740,"travel":false,"busy":false,"dialog":false}
+bromo after 82.5s {"map":"room","x":755,"y":740,"travel":false,"busy":false,"dialog":false} buttons: vActivityBtn | bLog | bSkip | Tutup | bNext
+  settled {"map":"room","x":755,"y":740,"travel":false,"busy":false,"dialog":false}
+  walk right dx= 0
+  no room btn page.click: Timeout 30000ms exceeded.
+[2m  - waiting for locator('.tr
+  back {"map":"room","x":755,"y":740,"travel":false,"busy":false,"dialog":false}
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+page.click: Timeout 30000ms exceeded.
+[2m  - waiting for locator('.travelChoice[onclick*="\'bali\'"]')[22m
+[2m    - locator resolved to <button class="travelChoice" onclick="chooseTravel('bali')">…</button>[22m
+[2m  - attempting click action[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is not visible[22m
+[2m    - retrying click action[22m
+[2m    - waiting 20ms[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is not visible[22m
+[2m    - retrying click action[22m
+[2m      - waiting 100ms[22m
+[2m    48 × waiting for element to be visible, enabled and stable[22m
+[2m       - element is not visible[22m
+[2m     - retrying click action[22m
+[2m       - waiting 500ms[22m
+
+    '  - attempting click action',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is not visible',
+    '    - retrying click action',
+    '    - waiting 20ms',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is not visible',
+    '    - retrying click action',
+    '      - waiting 100ms',
+    '    48 × waiting for element to be visible, enabled and stable',
+    '       - element is not visible',
+    '     - retrying click action',
+    '       - waiting 500ms'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v22.23.5
+=== t5
+  t 0 {"map":"room","x":780,"y":585,"busy":false,"bmode":"story"}
+  t 10 {"map":"bromo","x":770,"y":925,"busy":false,"bmode":null}
+bromo {"map":"bromo","x":770,"y":925,"busy":false,"bmode":null}
+ walk up dy= -138
+ back {"map":"room","x":755,"y":740,"busy":false,"bmode":null}
+bali iframe true
+ bali state { loc: 'sanur', x: 455, y: 525, modal: false }
+ bali after walk { loc: 'sanur', x: 412, y: 525 }
+ bali after route { loc: 'ubud', modal: false }
+ back from bali {"map":"room","x":755,"y":740,"busy":false,"bmode":null} iframe gone true
+errors [] fails []
+=== t6
+landscape {
+  viewport: { width: 750, height: 342 },
+  loadMs: 361,
+  approxBytesWithLength: 4789462,
+  touchUI: { touch: 'block', joy: 150, run: true, interact: true },
+  start: { x: 780, y: 585, dir: 'up' },
+  afterJoystickLeft: { x: 590, y: 585, dir: 'left' },
+  afterTapCat: { x: 828, y: 558, dir: 'right' },
+  catBubbleOpen: true,
+  errs: []
+}
+portrait {
+  viewport: { width: 390, height: 664 },
+  loadMs: 308,
+  approxBytesWithLength: 4789462,
+  touchUI: { touch: 'block', joy: 150, run: true, interact: true },
+  start: { x: 780, y: 585, dir: 'up' },
+  afterJoystickLeft: { x: 604, y: 585, dir: 'left' },
+  afterTapCat: { x: 828, y: 558, dir: 'right' },
+  catBubbleOpen: true,
+  errs: []
+}
+=== t8
+laptop open true
+apps [
+  '200 surat/dear-zila.html',
+  '200 surat/sayang-os.html',
+  '200 surat/for-you-on-the-heavy-days.html',
+  '200 surat/special-delivery.html',
+  '200 surat/aku-ada-di-sini.html',
+  '200 surat/a-random-note-for-you.html',
+  '200 surat/dengan-pace-kamu-sendiri.html',
+  '200 surat/sepagi-ini-aku-sayang-kamu.html',
+  '200 surat/kangen-dari-febri.html',
+  '200 surat/good-morning-sayang.html'
+]
+app iframe loaded true Dear Zila — You Are Allowed to Just Be 🤍
+makeup { bubble: true, tools: 12, canvas: true }
+cek-file text: Cek file game Buka halaman ini melalui link GitHub Pages setelah unggah selesai. Pemeriksaan ini mengecek keberadaan file, bukan seluruh fungsi game. Periksa kelengkapan Buka game
+errors [] fails []

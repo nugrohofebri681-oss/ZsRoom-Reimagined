@@ -1,0 +1,3 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();await p.goto('http://localhost:8765/index.html');await p.waitForFunction(()=>document.documentElement.dataset.zw==='ready');
+const r=await p.evaluate(()=>{const out={};for(const [id,og] of [['room',ROOM_BLOCKED],['mixue',mixueBlocked]]){const c=ZW.maps.get(id).compiled;let n=0,diff=0,samples=[];for(let x=0;x<=1536;x+=1)for(let y=0;y<=1024;y+=1){for(const [ox,oy] of [[0,0],[.5,.5],[.25,.75]]){n++;const a=og(x+ox,y+oy),b=c.blocked(x+ox,y+oy);if(a!==b){diff++;if(samples.length<5)samples.push([x+ox,y+oy,a,b])}}}out[id]={checked:n,mismatches:diff,samples}}return out});
+console.log(JSON.stringify(r,null,1));await b.close()})();

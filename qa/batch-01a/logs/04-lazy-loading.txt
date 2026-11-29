@@ -1,0 +1,18 @@
+boot: requests 117 MB 4.68 deferred requested at boot: none held: [
+  'assets/mixue/latar-mixue.webp',
+  'assets/dimsum/latar-dmentai.webp',
+  'assets/bersama/sprite-npc.webp',
+  'assets/dimsum/npc-memesan-belakang.webp',
+  'assets/jogja/latar-jogja.webp',
+  'assets/bersama/sprite-febri.webp',
+  'assets/jogja/duduk-berdua.webp',
+  'assets/sabang/latar-sabang.webp'
+]
+after hovering Mixue: latar-mixue requested true
+chose D'mentai → {"map":"dimsum","bgLoaded":true,"npcLoaded":true} requested: latar-dmentai.webp=true sprite-npc.webp=true
+still not requested (not visited): [
+  'latar-sabang.webp',
+  'latar-jogja.webp',
+  'sprite-febri.webp',
+  'duduk-berdua.webp'
+]

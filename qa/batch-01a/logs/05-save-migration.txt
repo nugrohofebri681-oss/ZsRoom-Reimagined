@@ -1,0 +1,30 @@
+first open {
+ "exists": true,
+ "version": 2,
+ "migratedThisSession": true,
+ "snapshotKeys": [
+  "bali-foto-v2",
+  "zila-bromo-v1",
+  "zila-dialogue-edition",
+  "zila-dimsum-v1",
+  "zila-febri-together-v1",
+  "zila-jogja-v1",
+  "zila-lemari-v1",
+  "zila-sabang-v1",
+  "zilas-world-bali-v1"
+ ],
+ "lemari": "maroon",
+ "dimsum": {
+  "done": 7,
+  "revenue": 245000
+ },
+ "legacyUntouched": true,
+ "ogStillReads": {
+  "outfit": "maroon",
+  "dsDone": 7,
+  "bromoOutfit": "cocoa"
+ }
+}
+mirror after OG write { done: 8, revenue: 260000 }
+restoreLegacy → [ 'zila-bromo-v1' ] bromo back true
+second open migratedThisSession false
