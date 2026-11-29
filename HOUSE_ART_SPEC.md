@@ -37,7 +37,7 @@ Draw one continuous background with all architecture, static furnishings and dec
 
 ### Generation prompt
 
-undefined
+[Exact V1 ImageGen prompt](art/batch-01b.1/prompts/v1.txt).
 
 ## Artwork review
 
@@ -50,3 +50,25 @@ ImageGen produced a native 1536 × 1024 PNG with the bedroom crop as its visual 
 The concept carries over frontal furniture, rose bedroom textiles, the lit vanity and the warm lamps against blue windows. All proposed rooms are present in one illustration, along with the front terrace and cross-hall. The enlarged footprint makes bedroom furniture smaller in the full-house view. Use the original 66 × 95 sprite frame for scale checks at room zoom in production.
 
 Before production, add a visibly passable threshold from the cross-hall to the guest living room, open or reposition the family-room threshold currently behind the TV cabinet, and check chair clearances at the dining table at sprite scale. The entrance is pictured with its door closed. Confirm how its threshold will read in the approved art. Pause here for composition and layout approval.
+
+## Batch 01B.1 · Expanded footprint
+
+The V1 artwork remains available at its original path and as [house-concept-v1.png](art/batch-01b.1/house-concept-v1.png). The approved art direction carries forward into three camera studies. The shared target footprint increases from roughly 11 × 9 m to 12.8 × 10.4 m including the terrace. Room widths and depths increase around human-sized furniture. The whole house is visible in review art. Future play frames only the nearby environment in a scrolling viewport.
+
+```text
+BACK
+[Zila bedroom]   [Bath]        [Second bedroom]   [Kitchen]
+       door        door              door            opening
+==================== continuous cross-hall =================
+      opening     opening           opening          opening
+[Guest living]  [Vestibule]    [Family room] <--> [Dining]
+                   open door                       ^ Kitchen
+                 [Terrace]
+FRONT
+```
+
+Keep the cross-hall about 1.4 m clear, main openings about 1 m clear and kitchen prep and dining approaches about 1.2 m clear as design targets. Maintain the normal-size bed and seats while moving fixtures to room edges. Move the TV to the front of the family room and leave its back opening and eastern connection clear. Front terrace access should read through the threshold to the entry and the cross-hall. The rear rooms need distinct access gaps. Confirm that the hall and thresholds provide passing space at character scale.
+
+The OG composition uses near-parallel horizontal edges, upright furniture façades and a low front cutaway, with deep floor areas and layered wall props. Indigo city views, amber bulbs, rose fabrics, timber grain, photo collages and books give the bedroom its character. Preserve those details at equivalent room zoom. Use quieter furnishings in shared rooms so floors and doorways read clearly.
+
+Layer A is one illustration of all static elements. Extract Layer B occlusion masks from the approved pixels where foreground objects cross character paths. Defer Layer C state artwork and Layer D individual gameplay items until the composition is approved. See the [camera exploration](HOUSE_CAMERA_EXPLORATION.md), [scale validation](HOUSE_SCALE_VALIDATION.md) and [artwork review](HOUSE_ART_REVIEW.md).
