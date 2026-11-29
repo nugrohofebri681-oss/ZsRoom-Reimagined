@@ -1,0 +1,35 @@
+/* ZsRoom Reimagined · engine/zw.css — engine UI only (HUD, toast, loading). */
+#zwToast,#zwLoading{position:absolute;left:50%;transform:translateX(-50%);z-index:30000;pointer-events:none;opacity:0;transition:opacity .2s;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;color:#ffe9f1;background:#1b1222ee;border:2px solid #d79ab3;box-shadow:4px 4px 0 #0008;padding:8px 14px;max-width:min(86%,560px);text-align:center}
+#zwToast{top:12%}#zwLoading{bottom:18%}
+#zwToast.on,#zwLoading.on{opacity:1}
+#zwHud{position:absolute;inset:0;z-index:6900;pointer-events:none;font:12px/1.45 ui-monospace,Menlo,Consolas,monospace;color:#ffe9f1}
+#zwHud[hidden]{display:none}
+.zwCard{background:#1b1222e6;border:2px solid #b97a98;box-shadow:3px 3px 0 #0009}
+.zwLoc{position:absolute;left:max(12px,env(safe-area-inset-left));top:max(12px,env(safe-area-inset-top));padding:7px 12px;display:flex;flex-direction:column;gap:1px;min-width:150px}
+.zwLoc b{color:#ffd0e2;font-size:13px}
+.zwTop{position:absolute;right:max(12px,env(safe-area-inset-right));top:max(12px,env(safe-area-inset-top));display:flex;gap:8px}
+.zwTop button,#zwBag button{pointer-events:auto;font:inherit;color:#fff;background:#6e405c;border:2px solid #d79ab3;padding:7px 12px;cursor:pointer;box-shadow:2px 2px 0 #0009}
+.zwHotbar{position:absolute;left:50%;transform:translateX(-50%);bottom:max(12px,env(safe-area-inset-bottom));display:flex;gap:5px;padding:5px;pointer-events:auto}
+.zwSlot{position:relative;width:52px;height:52px;padding:0;background:#2b1934;border:2px solid #5d3a52;color:#fff;cursor:pointer;display:grid;place-items:center}
+.zwSlot.sel{border-color:#ffd0e2;box-shadow:inset 0 0 0 2px #d79ab3}
+.zwSlot i{position:absolute;left:3px;top:1px;font-style:normal;font-size:9px;color:#c9a6bb}
+.zwSlot em{position:absolute;right:3px;bottom:1px;font-style:normal;font-size:10px;font-weight:700}
+.zwSlot img{max-width:38px;max-height:38px;object-fit:contain}
+#zwBag{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(92%,420px);max-height:70%;overflow:auto;padding:12px 14px;pointer-events:auto}
+#zwBag header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.zwBagItem{display:flex;align-items:center;gap:10px;padding:6px;border-bottom:1px solid #ffffff14}
+.zwBagItem img{width:34px;height:34px;object-fit:contain;background:#2b1934}
+.zwBagItem span{flex:1;display:flex;flex-direction:column}.zwBagItem small{color:#c9a6bb}
+.zwSmall{color:#c9a6bb;font-size:11px}
+/* On world maps the OG fixed-screen badges are not used. */
+body.zwWorld #mapBadge,body.zwWorld #dsPanel,body.zwWorld #mixueHudLeft,body.zwWorld #mixueHudRight{display:none!important}
+/* Touch layouts: keep the hotbar clear of the joystick (left) and A/RUN (right). */
+@media (pointer:coarse),(max-width:760px){
+  .zwHotbar{bottom:auto;top:max(12px,env(safe-area-inset-top));gap:3px;padding:3px}
+  .zwSlot{width:40px;height:40px}.zwSlot img{max-width:30px;max-height:30px}
+  .zwLoc{top:auto;bottom:max(180px,calc(env(safe-area-inset-bottom) + 170px));min-width:0;padding:5px 9px}
+}
+/* World maps fill any aspect ratio, so the OG "rotate to landscape" hint is not needed there. */
+body.zwWorld #rotateHint{display:none!important}
+body.zwWorld.zwDialog .zwHotbar{visibility:hidden}
+body.zwWorld.zwDialog .zwTop{visibility:hidden}

@@ -1,0 +1,47 @@
+{
+ "id": "jogja",
+ "name": "Jogja · ketemu Febri",
+ "kind": "legacy",
+ "contract": 1,
+ "size": {
+  "w": 1536,
+  "h": 1024
+ },
+ "plate": {
+  "chunks": [
+   {
+    "src": "assets/jogja/latar-jogja.webp",
+    "x": 0,
+    "y": 0,
+    "w": 1536,
+    "h": 1024
+   }
+  ]
+ },
+ "camera": {
+  "mode": "fixed",
+  "zoom": 1
+ },
+ "character": {
+  "height": 95
+ },
+ "collision": {
+  "mode": "legacy",
+  "source": "jSolids",
+  "note": "Point-based OG rules with padding and NPC blockers; kept as-is. Debug overlay reads the live array."
+ },
+ "hotspotsSource": "jObjects",
+ "spawns": {
+  "default": {
+   "x": 770,
+   "y": 905,
+   "dir": "up"
+  }
+ },
+ "assets": {
+  "gateGroups": [
+   "jogja"
+  ],
+  "note": ""
+ }
+}

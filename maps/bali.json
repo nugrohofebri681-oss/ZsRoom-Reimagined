@@ -1,0 +1,12 @@
+{
+ "id": "bali",
+ "name": "Bali · tiga cap perjalanan",
+ "kind": "external",
+ "contract": 1,
+ "page": "bali.html",
+ "size": {
+  "w": 960,
+  "h": 640
+ },
+ "note": "Runs in its own page inside an iframe; returns with postMessage('bali:room')."
+}

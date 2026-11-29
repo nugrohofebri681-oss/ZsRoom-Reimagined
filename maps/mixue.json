@@ -1,0 +1,151 @@
+{
+ "id": "mixue",
+ "name": "Mixue",
+ "kind": "legacy",
+ "contract": 1,
+ "size": {
+  "w": 1536,
+  "h": 1024
+ },
+ "plate": {
+  "chunks": [
+   {
+    "src": "assets/mixue/latar-mixue.webp",
+    "x": 0,
+    "y": 0,
+    "w": 1536,
+    "h": 1024
+   }
+  ]
+ },
+ "camera": {
+  "mode": "fixed",
+  "zoom": 1
+ },
+ "character": {
+  "height": 95
+ },
+ "collision": {
+  "mode": "data",
+  "feet": {
+   "ox": -17,
+   "oy": -19,
+   "w": 34,
+   "h": 22
+  },
+  "walkable": [
+   {
+    "x": 340,
+    "y": 475,
+    "w": 845,
+    "h": 473,
+    "note": "shop floor"
+   }
+  ],
+  "passages": [
+   {
+    "x": 650,
+    "y": 900,
+    "w": 240,
+    "h": 100000,
+    "note": "exit opening (strict)"
+   }
+  ],
+  "blockers": [
+   {
+    "x": 325,
+    "y": 120,
+    "w": 890,
+    "h": 355
+   },
+   {
+    "x": 458,
+    "y": 665,
+    "w": 205,
+    "h": 185
+   },
+   {
+    "x": 847,
+    "y": 607,
+    "w": 210,
+    "h": 145
+   },
+   {
+    "x": 847,
+    "y": 785,
+    "w": 210,
+    "h": 150
+   },
+   {
+    "x": 354,
+    "y": 515,
+    "w": 275,
+    "h": 90
+   },
+   {
+    "x": 1125,
+    "y": 450,
+    "w": 95,
+    "h": 400
+   }
+  ]
+ },
+ "spawns": {
+  "default": {
+   "x": 768,
+   "y": 900,
+   "dir": "up"
+  }
+ },
+ "hotspots": [
+  {
+   "id": "counter",
+   "type": "cooking",
+   "shape": {
+    "x": 390,
+    "y": 330,
+    "w": 700,
+    "h": 185
+   },
+   "handler": "legacy"
+  },
+  {
+   "id": "exit",
+   "type": "door",
+   "shape": {
+    "x": 650,
+    "y": 905,
+    "w": 250,
+    "h": 100
+   },
+   "handler": "legacy"
+  },
+  {
+   "id": "table2",
+   "type": "seat",
+   "shape": {
+    "x": 847,
+    "y": 607,
+    "w": 210,
+    "h": 145
+   },
+   "handler": "legacy"
+  },
+  {
+   "id": "mascot",
+   "type": "inspect",
+   "shape": {
+    "x": 1110,
+    "y": 700,
+    "w": 115,
+    "h": 180
+   },
+   "handler": "legacy"
+  }
+ ],
+ "assets": {
+  "gateGroups": [
+   "mixue"
+  ]
+ }
+}

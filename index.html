@@ -10,6 +10,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
+<!-- ZsRoom Reimagined engine (Batch 01A): must load before any OG script -->
+<script src="engine/asset-gate.js"></script>
+<link rel="stylesheet" href="engine/zw.css">
 <title>Zila & Febri — Bromo, Jogja dan Sabang</title>
 <style>
 *{box-sizing:border-box}
@@ -2012,5 +2015,16 @@ const mInteract=interact;interact=function(){if(currentMap==='room'&&!dialog&&!v
 (()=>{const prev=chooseTravel;travelDestinations.bali={name:'Bali · tiga cap perjalanan',icon:'🌺',desc:'Sanur, Ubud, dan Uluwatu dalam satu perjalanan',message:'Terbang ke Bali'};let frame=null;chooseTravel=function(dest){if(dest!=='bali')return prev(dest);if(!travelMenuOpen||travelBusy||frame)return;closeTravelMenu();travelClearKeys();frame=document.createElement('iframe');frame.title='Bali · tiga map';frame.src='bali.html';frame.style.cssText='position:fixed;inset:0;width:100%;height:100%;border:0;z-index:2147483600;background:#241a2d';document.body.append(frame);frame.focus()};addEventListener('message',e=>{if(frame&&e.source===frame.contentWindow&&e.data==='bali:room'&&e.origin===location.origin){frame.remove();frame=null;travelClearKeys();dsSwitch('room')}})})();
 </script><script src="motion.js"></script>
 <script src="navigation.js"></script>
+<!-- ZsRoom Reimagined engine (Batch 01A): installed as the outer layer over the OG chain -->
+<script src="engine/zw-core.js"></script>
+<script src="engine/zw-camera.js"></script>
+<script src="engine/zw-save.js"></script>
+<script src="engine/zw-assets.js"></script>
+<script src="engine/zw-registry.js"></script>
+<script src="engine/zw-interactions.js"></script>
+<script src="engine/zw-world.js"></script>
+<script src="engine/zw-hud.js"></script>
+<script src="engine/zw-debug.js"></script>
+<script src="engine/zw-boot.js"></script>
 </body>
 </html>

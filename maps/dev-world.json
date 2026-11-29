@@ -1,0 +1,730 @@
+{
+ "id": "dev-world",
+ "name": "DEV · Dunia uji kamera",
+ "kind": "world",
+ "contract": 1,
+ "devOnly": true,
+ "note": "Development-only scene. Composes four EXISTING plates (no new artwork) into a 3072x2048 world to exercise the follow camera, chunked plates, polygon collision, y-sorting, plate-cut foreground masks, hotspots and the HUD. Only reachable with ?dev=1.",
+ "size": {
+  "w": 3072,
+  "h": 2048
+ },
+ "plate": {
+  "chunks": [
+   {
+    "id": "jogja",
+    "src": "assets/jogja/latar-jogja.webp",
+    "x": 0,
+    "y": 0,
+    "w": 1536,
+    "h": 1024
+   },
+   {
+    "id": "sabang",
+    "src": "assets/sabang/latar-sabang.webp",
+    "x": 1536,
+    "y": 0,
+    "w": 1536,
+    "h": 1024
+   },
+   {
+    "id": "bromo",
+    "src": "assets/bromo/map.webp",
+    "x": 0,
+    "y": 1024,
+    "w": 1536,
+    "h": 1024
+   },
+   {
+    "id": "room",
+    "src": "assets/kamar/latar-kamar.webp",
+    "x": 1536,
+    "y": 1024,
+    "w": 1536,
+    "h": 1024
+   }
+  ],
+  "background": "#08060d"
+ },
+ "camera": {
+  "mode": "follow",
+  "zoom": {
+   "default": 1,
+   "mobile": 1.25
+  },
+  "minZoom": 0.6,
+  "maxZoom": 2.5,
+  "bounds": [
+   0,
+   0,
+   3072,
+   2048
+  ],
+  "deadzone": {
+   "w": 0.18,
+   "h": 0.16
+  },
+  "lerp": 6,
+  "lookAhead": 48
+ },
+ "character": {
+  "height": 95,
+  "speed": 165
+ },
+ "collision": {
+  "mode": "data",
+  "feet": {
+   "ox": -17,
+   "oy": -19,
+   "w": 34,
+   "h": 22
+  },
+  "walkable": [
+   {
+    "x": 70,
+    "y": 350,
+    "w": 1400,
+    "h": 560,
+    "note": "jogja plaza"
+   },
+   {
+    "x": 1606,
+    "y": 455,
+    "w": 1400,
+    "h": 460,
+    "note": "sabang beach"
+   },
+   {
+    "x": 60,
+    "y": 1404,
+    "w": 1400,
+    "h": 560,
+    "note": "bromo viewpoint"
+   },
+   {
+    "x": 1747,
+    "y": 1204,
+    "w": 1115,
+    "h": 669,
+    "note": "room floor"
+   },
+   {
+    "x": 1380,
+    "y": 560,
+    "w": 340,
+    "h": 200,
+    "note": "corridor jogja-sabang"
+   },
+   {
+    "x": 620,
+    "y": 850,
+    "w": 300,
+    "h": 600,
+    "note": "corridor jogja-bromo"
+   },
+   {
+    "x": 2236,
+    "y": 850,
+    "w": 150,
+    "h": 400,
+    "note": "corridor sabang-room"
+   },
+   {
+    "x": 1380,
+    "y": 1724,
+    "w": 420,
+    "h": 140,
+    "note": "corridor bromo-room"
+   },
+   {
+    "poly": [
+     [
+      300,
+      1150
+     ],
+     [
+      560,
+      1150
+     ],
+     [
+      620,
+      1220
+     ],
+     [
+      620,
+      1420
+     ],
+     [
+      300,
+      1420
+     ]
+    ],
+    "note": "polygon test patch (bromo)"
+   }
+  ],
+  "passages": [],
+  "blockers": [
+   {
+    "x": 130,
+    "y": 328,
+    "w": 380,
+    "h": 190,
+    "note": "jogja"
+   },
+   {
+    "x": 1125,
+    "y": 323,
+    "w": 310,
+    "h": 195,
+    "note": "jogja"
+   },
+   {
+    "x": 943,
+    "y": 432,
+    "w": 56,
+    "h": 51,
+    "note": "jogja"
+   },
+   {
+    "x": 0,
+    "y": 658,
+    "w": 425,
+    "h": 143,
+    "note": "jogja"
+   },
+   {
+    "x": 1085,
+    "y": 648,
+    "w": 352,
+    "h": 135,
+    "note": "jogja"
+   },
+   {
+    "x": 1591,
+    "y": 433,
+    "w": 369,
+    "h": 275,
+    "note": "sabang"
+   },
+   {
+    "x": 2668,
+    "y": 638,
+    "w": 380,
+    "h": 142,
+    "note": "sabang"
+   },
+   {
+    "x": 2916,
+    "y": 355,
+    "w": 156,
+    "h": 258,
+    "note": "sabang"
+   },
+   {
+    "x": 2020,
+    "y": 865,
+    "w": 212,
+    "h": 159,
+    "note": "sabang"
+   },
+   {
+    "x": 2387,
+    "y": 865,
+    "w": 215,
+    "h": 159,
+    "note": "sabang"
+   },
+   {
+    "x": 48,
+    "y": 1354,
+    "w": 330,
+    "h": 200,
+    "note": "bromo"
+   },
+   {
+    "x": 1200,
+    "y": 1379,
+    "w": 325,
+    "h": 220,
+    "note": "bromo"
+   },
+   {
+    "x": 930,
+    "y": 1369,
+    "w": 180,
+    "h": 110,
+    "note": "bromo"
+   },
+   {
+    "x": 65,
+    "y": 1644,
+    "w": 355,
+    "h": 175,
+    "note": "bromo"
+   },
+   {
+    "x": 1777,
+    "y": 1214,
+    "w": 223,
+    "h": 315,
+    "note": "room"
+   },
+   {
+    "x": 1997,
+    "y": 1241,
+    "w": 72,
+    "h": 126,
+    "note": "room"
+   },
+   {
+    "x": 2209,
+    "y": 1240,
+    "w": 259,
+    "h": 151,
+    "note": "room"
+   },
+   {
+    "x": 2282,
+    "y": 1367,
+    "w": 92,
+    "h": 80,
+    "note": "room"
+   },
+   {
+    "x": 2540,
+    "y": 1188,
+    "w": 255,
+    "h": 218,
+    "note": "room"
+   },
+   {
+    "x": 2729,
+    "y": 1320,
+    "w": 104,
+    "h": 184,
+    "note": "room"
+   },
+   {
+    "x": 1756,
+    "y": 1477,
+    "w": 112,
+    "h": 230,
+    "note": "room"
+   },
+   {
+    "x": 1871,
+    "y": 1578,
+    "w": 206,
+    "h": 158,
+    "note": "room"
+   },
+   {
+    "x": 2601,
+    "y": 1611,
+    "w": 148,
+    "h": 116,
+    "note": "room"
+   },
+   {
+    "x": 2753,
+    "y": 1549,
+    "w": 92,
+    "h": 263,
+    "note": "room"
+   },
+   {
+    "x": 2494,
+    "y": 1732,
+    "w": 161,
+    "h": 86,
+    "note": "room"
+   },
+   {
+    "x": 2156,
+    "y": 1780,
+    "w": 76,
+    "h": 90,
+    "note": "room"
+   },
+   {
+    "x": 2371,
+    "y": 1784,
+    "w": 73,
+    "h": 86,
+    "note": "room"
+   },
+   {
+    "poly": [
+     [
+      2580,
+      620
+     ],
+     [
+      2700,
+      600
+     ],
+     [
+      2760,
+      690
+     ],
+     [
+      2640,
+      760
+     ],
+     [
+      2560,
+      700
+     ]
+    ],
+    "id": "rock",
+    "note": "polygon blocker test (sabang sand)"
+   }
+  ]
+ },
+ "spawns": {
+  "default": {
+   "x": 770,
+   "y": 700,
+   "dir": "down"
+  },
+  "room": {
+   "x": 2291,
+   "y": 1700,
+   "dir": "up"
+  },
+  "sabang": {
+   "x": 2300,
+   "y": 800,
+   "dir": "down"
+  },
+  "bromo": {
+   "x": 770,
+   "y": 1700,
+   "dir": "up"
+  },
+  "lamp-behind": {
+   "x": 1000,
+   "y": 410,
+   "dir": "right"
+  }
+ },
+ "characters": [
+  {
+   "id": "bu-sari",
+   "name": "Bu Sari",
+   "sheet": "assets/bersama/sprite-npc.webp",
+   "rect": [
+    1113,
+    26,
+    273,
+    474
+   ],
+   "height": 95,
+   "x": 452,
+   "y": 560,
+   "solid": {
+    "w": 56,
+    "h": 38
+   }
+  },
+  {
+   "id": "mbak-laras",
+   "name": "Mbak Laras",
+   "sheet": "assets/bersama/sprite-npc.webp",
+   "rect": [
+    114,
+    47,
+    314,
+    453
+   ],
+   "height": 95,
+   "x": 1382,
+   "y": 567,
+   "solid": {
+    "w": 56,
+    "h": 38
+   }
+  },
+  {
+   "id": "kak-rani",
+   "name": "Kak Rani",
+   "sheet": "assets/bersama/sprite-npc.webp",
+   "rect": [
+    1113,
+    26,
+    273,
+    474
+   ],
+   "height": 95,
+   "x": 1941,
+   "y": 760,
+   "solid": {
+    "w": 56,
+    "h": 38
+   }
+  }
+ ],
+ "foreground": [
+  {
+   "id": "jogja-lamp",
+   "mode": "plate-cut",
+   "baseline": 478,
+   "note": "Malioboro lamp post; cut from the jogja plate",
+   "shapes": [
+    {
+     "x": 920,
+     "y": 287,
+     "w": 100,
+     "h": 55
+    },
+    {
+     "x": 957,
+     "y": 287,
+     "w": 23,
+     "h": 191
+    },
+    {
+     "x": 929,
+     "y": 349,
+     "w": 34,
+     "h": 76
+    },
+    {
+     "x": 980,
+     "y": 349,
+     "w": 34,
+     "h": 76
+    },
+    {
+     "x": 945,
+     "y": 455,
+     "w": 47,
+     "h": 25
+    }
+   ]
+  }
+ ],
+ "overlays": [],
+ "hotspots": [
+  {
+   "id": "wardrobe",
+   "type": "wardrobe",
+   "shape": {
+    "x": 2540,
+    "y": 1188,
+    "w": 255,
+    "h": 218
+   },
+   "stand": {
+    "x": 2666,
+    "y": 1434,
+    "dir": "up"
+   }
+  },
+  {
+   "id": "laptop",
+   "type": "computer",
+   "shape": {
+    "x": 1871,
+    "y": 1578,
+    "w": 206,
+    "h": 158
+   },
+   "stand": {
+    "x": 1976,
+    "y": 1759,
+    "dir": "up"
+   }
+  },
+  {
+   "id": "vanity",
+   "type": "makeup",
+   "shape": {
+    "x": 2209,
+    "y": 1240,
+    "w": 259,
+    "h": 151
+   },
+   "stand": {
+    "x": 2236,
+    "y": 1419,
+    "dir": "up"
+   }
+  },
+  {
+   "id": "bed",
+   "type": "bed",
+   "shape": {
+    "x": 1777,
+    "y": 1214,
+    "w": 223,
+    "h": 315
+   },
+   "stand": {
+    "x": 2031,
+    "y": 1474,
+    "dir": "left"
+   },
+   "data": {
+    "lines": [
+     "Kasurnya empuk.. tapi belum ngantuk hehe."
+    ]
+   }
+  },
+  {
+   "id": "door",
+   "type": "door",
+   "shape": {
+    "x": 2234,
+    "y": 1733,
+    "w": 111,
+    "h": 145
+   },
+   "stand": {
+    "x": 2291,
+    "y": 1764,
+    "dir": "down"
+   },
+   "data": {
+    "travelMenu": true
+   }
+  },
+  {
+   "id": "oyen",
+   "type": "npc",
+   "shape": {
+    "x": 2438,
+    "y": 1544,
+    "w": 92,
+    "h": 90
+   },
+   "stand": {
+    "x": 2484,
+    "y": 1664,
+    "dir": "up"
+   },
+   "data": {
+    "name": "Oyen",
+    "lines": [
+     "Meow~",
+     "Oyen: Meowww~ (minta makan)"
+    ]
+   }
+  },
+  {
+   "id": "angkringan",
+   "type": "cooking",
+   "shape": {
+    "x": 425,
+    "y": 518,
+    "w": 55,
+    "h": 48
+   },
+   "stand": {
+    "x": 520,
+    "y": 620,
+    "dir": "up"
+   },
+   "data": {
+    "gives": "o-choco-sundae",
+    "lines": [
+     "Bu Sari: Ini, Mbak. Masih dingin.",
+     "Zila: Makasih, Bu! ♡"
+    ]
+   }
+  },
+  {
+   "id": "bench",
+   "type": "seat",
+   "shape": {
+    "x": 1150,
+    "y": 762,
+    "w": 180,
+    "h": 18
+   },
+   "stand": {
+    "x": 1240,
+    "y": 805,
+    "dir": "up"
+   },
+   "data": {
+    "lines": [
+     "Duduk sebentar.. anginnya enak."
+    ]
+   }
+  },
+  {
+   "id": "mbak-laras",
+   "type": "npc",
+   "shape": {
+    "x": 1352,
+    "y": 500,
+    "w": 60,
+    "h": 70
+   },
+   "stand": {
+    "x": 1330,
+    "y": 600,
+    "dir": "right"
+   },
+   "data": {
+    "name": "Mbak Laras",
+    "lines": [
+     "Mbak Laras: Batiknya baru datang, mau lihat?",
+     "Zila: Nanti yaa, Mbak, lagi jalan-jalan dulu hehe."
+    ]
+   }
+  },
+  {
+   "id": "lip-tint",
+   "type": "pickup",
+   "shape": {
+    "x": 2233,
+    "y": 470,
+    "w": 116,
+    "h": 30
+   },
+   "stand": {
+    "x": 2290,
+    "y": 510,
+    "dir": "up"
+   },
+   "data": {
+    "gives": "makeup-lip",
+    "once": true,
+    "lines": [
+     "Eh, ada lip tint ketinggalan di pasir.. aku simpan dulu yaa."
+    ]
+   }
+  },
+  {
+   "id": "jeep",
+   "type": "minigame",
+   "shape": {
+    "x": 65,
+    "y": 1644,
+    "w": 355,
+    "h": 175
+   },
+   "stand": {
+    "x": 450,
+    "y": 1740,
+    "dir": "left"
+   },
+   "data": {
+    "minigame": "jeep-check"
+   }
+  }
+ ],
+ "travel": {
+  "name": "DEV · Dunia uji kamera",
+  "icon": "🧪",
+  "desc": "Hanya mode pengembang (?dev=1)",
+  "message": "Ke dunia uji kamera"
+ },
+ "assets": {
+  "images": [],
+  "audio": [],
+  "gateGroups": []
+ }
+}

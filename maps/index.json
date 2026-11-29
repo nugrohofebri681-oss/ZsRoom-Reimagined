@@ -1,0 +1,13 @@
+{
+ "contract": 1,
+ "maps": [
+  "room",
+  "mixue",
+  "dimsum",
+  "jogja",
+  "sabang",
+  "bromo",
+  "bali",
+  "dev-world"
+ ]
+}

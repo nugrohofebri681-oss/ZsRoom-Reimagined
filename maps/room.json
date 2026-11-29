@@ -1,0 +1,288 @@
+{
+ "id": "room",
+ "name": "Kamar Zila",
+ "kind": "legacy",
+ "contract": 1,
+ "size": {
+  "w": 1536,
+  "h": 1024
+ },
+ "plate": {
+  "chunks": [
+   {
+    "src": "assets/kamar/latar-kamar.webp",
+    "x": 0,
+    "y": 0,
+    "w": 1536,
+    "h": 1024
+   }
+  ]
+ },
+ "camera": {
+  "mode": "fixed",
+  "zoom": 1
+ },
+ "character": {
+  "height": 95
+ },
+ "collision": {
+  "mode": "data",
+  "feet": {
+   "ox": -17,
+   "oy": -19,
+   "w": 34,
+   "h": 22
+  },
+  "walkable": [
+   {
+    "x": 211,
+    "y": 180,
+    "w": 1115,
+    "h": 669,
+    "note": "room floor"
+   }
+  ],
+  "passages": [
+   {
+    "x": 690,
+    "y": 703,
+    "w": 126,
+    "h": 100000,
+    "note": "bottom doorway opening (strict)"
+   }
+  ],
+  "blockers": [
+   {
+    "x": 241,
+    "y": 190,
+    "w": 223,
+    "h": 315
+   },
+   {
+    "x": 461,
+    "y": 217,
+    "w": 72,
+    "h": 126
+   },
+   {
+    "x": 673,
+    "y": 216,
+    "w": 259,
+    "h": 151
+   },
+   {
+    "x": 746,
+    "y": 343,
+    "w": 92,
+    "h": 80
+   },
+   {
+    "x": 1004,
+    "y": 164,
+    "w": 255,
+    "h": 218
+   },
+   {
+    "x": 1193,
+    "y": 296,
+    "w": 104,
+    "h": 184
+   },
+   {
+    "x": 220,
+    "y": 453,
+    "w": 112,
+    "h": 230
+   },
+   {
+    "x": 335,
+    "y": 554,
+    "w": 206,
+    "h": 158
+   },
+   {
+    "x": 1065,
+    "y": 587,
+    "w": 148,
+    "h": 116
+   },
+   {
+    "x": 1217,
+    "y": 525,
+    "w": 92,
+    "h": 263
+   },
+   {
+    "x": 958,
+    "y": 708,
+    "w": 161,
+    "h": 86
+   },
+   {
+    "x": 620,
+    "y": 756,
+    "w": 76,
+    "h": 90
+   },
+   {
+    "x": 835,
+    "y": 760,
+    "w": 73,
+    "h": 86
+   }
+  ]
+ },
+ "spawns": {
+  "default": {
+   "x": 780,
+   "y": 585,
+   "dir": "up"
+  },
+  "fromTravel": {
+   "x": 755,
+   "y": 740,
+   "dir": "up"
+  }
+ },
+ "hotspots": [
+  {
+   "id": "bed",
+   "type": "bed",
+   "shape": {
+    "x": 241,
+    "y": 190,
+    "w": 223,
+    "h": 315
+   },
+   "handler": "legacy"
+  },
+  {
+   "id": "nightstand",
+   "type": "inspect",
+   "shape": {
+    "x": 461,
+    "y": 217,
+    "w": 72,
+    "h": 126
+   },
+   "handler": "legacy"
+  },
+  {
+   "id": "window",
+   "type": "inspect",
+   "shape": {
+    "x": 520,
+    "y": 38,
+    "w": 415,
+    "h": 190
+   },
+   "handler": "legacy"
+  },
+  {
+   "id": "vanity",
+   "type": "makeup",
+   "shape": {
+    "x": 673,
+    "y": 216,
+    "w": 259,
+    "h": 151
+   },
+   "handler": "legacy"
+  },
+  {
+   "id": "wardrobe",
+   "type": "wardrobe",
+   "shape": {
+    "x": 1004,
+    "y": 164,
+    "w": 255,
+    "h": 218
+   },
+   "handler": "legacy"
+  },
+  {
+   "id": "mirror",
+   "type": "mirror",
+   "shape": {
+    "x": 1193,
+    "y": 296,
+    "w": 104,
+    "h": 184
+   },
+   "handler": "legacy"
+  },
+  {
+   "id": "desk",
+   "type": "computer",
+   "shape": {
+    "x": 335,
+    "y": 554,
+    "w": 206,
+    "h": 158
+   },
+   "handler": "legacy"
+  },
+  {
+   "id": "bookshelf",
+   "type": "inspect",
+   "shape": {
+    "x": 220,
+    "y": 453,
+    "w": 112,
+    "h": 230
+   },
+   "handler": "legacy"
+  },
+  {
+   "id": "cat",
+   "type": "npc",
+   "shape": {
+    "x": 902,
+    "y": 520,
+    "w": 92,
+    "h": 90
+   },
+   "handler": "legacy"
+  },
+  {
+   "id": "catbed",
+   "type": "inspect",
+   "shape": {
+    "x": 1065,
+    "y": 587,
+    "w": 148,
+    "h": 116
+   },
+   "handler": "legacy"
+  },
+  {
+   "id": "table",
+   "type": "inspect",
+   "shape": {
+    "x": 958,
+    "y": 708,
+    "w": 161,
+    "h": 86
+   },
+   "handler": "legacy"
+  },
+  {
+   "id": "door",
+   "type": "door",
+   "shape": {
+    "x": 698,
+    "y": 709,
+    "w": 111,
+    "h": 145
+   },
+   "handler": "legacy"
+  }
+ ],
+ "travel": {
+  "name": "Kamar Zila",
+  "icon": "🏠"
+ },
+ "assets": {
+  "gateGroups": []
+ }
+}

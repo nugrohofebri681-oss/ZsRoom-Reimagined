@@ -1,0 +1,95 @@
+{
+ "contract": 1,
+ "items": [
+  {
+   "id": "twin-topping-milk-tea",
+   "name": "Twin Topping Milk Tea",
+   "category": "food",
+   "icon": "assets/mixue/twin-topping-milk-tea.webp"
+  },
+  {
+   "id": "o-choco-sundae",
+   "name": "O-Choco Lucky Sundae",
+   "category": "food",
+   "icon": "assets/mixue/o-choco-sundae.webp"
+  },
+  {
+   "id": "es-krim-original",
+   "name": "Es Krim Original",
+   "category": "food",
+   "icon": "assets/mixue/es-krim-original.webp"
+  },
+  {
+   "id": "makeup-skin",
+   "name": "Base",
+   "category": "cosmetic",
+   "icon": "assets/kamar/makeup-skin.webp"
+  },
+  {
+   "id": "makeup-concealer",
+   "name": "Concealer",
+   "category": "cosmetic",
+   "icon": "assets/kamar/makeup-concealer.webp"
+  },
+  {
+   "id": "makeup-powder",
+   "name": "Bedak",
+   "category": "cosmetic",
+   "icon": "assets/kamar/makeup-powder.webp"
+  },
+  {
+   "id": "makeup-blush",
+   "name": "Blush",
+   "category": "cosmetic",
+   "icon": "assets/kamar/makeup-blush.webp"
+  },
+  {
+   "id": "makeup-shadow",
+   "name": "Eyeshadow",
+   "category": "cosmetic",
+   "icon": "assets/kamar/makeup-shadow.webp"
+  },
+  {
+   "id": "makeup-liner",
+   "name": "Eyeliner",
+   "category": "cosmetic",
+   "icon": "assets/kamar/makeup-liner.webp"
+  },
+  {
+   "id": "makeup-mascara",
+   "name": "Maskara",
+   "category": "cosmetic",
+   "icon": "assets/kamar/makeup-mascara.webp"
+  },
+  {
+   "id": "makeup-lip",
+   "name": "Lip tint",
+   "category": "cosmetic",
+   "icon": "assets/kamar/makeup-lip.webp"
+  },
+  {
+   "id": "makeup-cushion",
+   "name": "Cushion",
+   "category": "cosmetic",
+   "icon": "assets/kamar/makeup-cushion.webp"
+  },
+  {
+   "id": "makeup-brush",
+   "name": "Kuas",
+   "category": "cosmetic",
+   "icon": "assets/kamar/makeup-brush.webp"
+  },
+  {
+   "id": "makeup-spray",
+   "name": "Setting spray",
+   "category": "cosmetic",
+   "icon": "assets/kamar/makeup-spray.webp"
+  },
+  {
+   "id": "makeup-remove",
+   "name": "Pembersih",
+   "category": "cosmetic",
+   "icon": "assets/kamar/makeup-remove.webp"
+  }
+ ]
+}

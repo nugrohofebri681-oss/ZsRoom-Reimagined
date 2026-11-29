@@ -1,0 +1,47 @@
+{
+ "id": "dimsum",
+ "name": "D'mentai",
+ "kind": "legacy",
+ "contract": 1,
+ "size": {
+  "w": 1536,
+  "h": 1024
+ },
+ "plate": {
+  "chunks": [
+   {
+    "src": "assets/dimsum/latar-dmentai.webp",
+    "x": 0,
+    "y": 0,
+    "w": 1536,
+    "h": 1024
+   }
+  ]
+ },
+ "camera": {
+  "mode": "fixed",
+  "zoom": 1
+ },
+ "character": {
+  "height": 95
+ },
+ "collision": {
+  "mode": "legacy",
+  "source": "dsSolids",
+  "note": "Point-based OG rules with padding and NPC blockers; kept as-is. Debug overlay reads the live array."
+ },
+ "hotspotsSource": "dsObjects",
+ "spawns": {
+  "default": {
+   "x": 768,
+   "y": 900,
+   "dir": "up"
+  }
+ },
+ "assets": {
+  "gateGroups": [
+   "dimsum"
+  ],
+  "note": ""
+ }
+}
