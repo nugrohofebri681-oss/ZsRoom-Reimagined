@@ -72,3 +72,7 @@ Keep the cross-hall about 1.4 m clear, main openings about 1 m clear and kitchen
 The OG composition uses near-parallel horizontal edges, upright furniture façades and a low front cutaway, with deep floor areas and layered wall props. Indigo city views, amber bulbs, rose fabrics, timber grain, photo collages and books give the bedroom its character. Preserve those details at equivalent room zoom. Use quieter furnishings in shared rooms so floors and doorways read clearly.
 
 Layer A is one illustration of all static elements. Extract Layer B occlusion masks from the approved pixels where foreground objects cross character paths. Defer Layer C state artwork and Layer D individual gameplay items until the composition is approved. See the [camera exploration](HOUSE_CAMERA_EXPLORATION.md), [scale validation](HOUSE_SCALE_VALIDATION.md) and [artwork review](HOUSE_ART_REVIEW.md).
+
+## Batch 01B.2 · Perspective reset
+
+The Batch 01B.1 house studies are archived as review references following user feedback. The current checkpoint is three original bedrooms with a steeper floor-first RPG camera. The [updated art-direction proposal](HOUSE_RPG_ART_DIRECTION.md) records the comparison, scale review and recommended direction for approval.
