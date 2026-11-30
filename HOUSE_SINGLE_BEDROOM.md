@@ -1,5 +1,7 @@
 # Zila’s single-bedroom house
 
+The [warm interior revision](art/single-bedroom-house-warm/README.md) is the current artwork for review and future handoff. The original plate linked below records the preceding palette.
+
 The current room program has one bedroom, Zila’s, and one bathroom. The rest of the footprint goes to the guest living room, family room, kitchen, dining area, circulation, front terrace, and garden. The [top-down RPG bedroom](art/batch-01b.2/bedroom-pixel.png) guided the camera, materials, and warmth of the complete house.
 
 [Native source PNG](art/single-bedroom-house/house-source.png) · [WebP plate](art/single-bedroom-house/plate-0-0.webp) · [Art comparison](art/single-bedroom-house/art-comparison.webp) · [Zila scale preview](art/single-bedroom-house/scale-preview.webp) · [Generation prompt](art/single-bedroom-house/generation-prompt.txt)
