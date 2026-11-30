@@ -1,5 +1,7 @@
 # Batch 01B · House interaction plan
 
+The [single-bedroom house handoff](HOUSE_SINGLE_BEDROOM.md#circulation-and-interactions) defines the current room program and approach landmarks. The plans below document the earlier two-bedroom studies.
+
 Approach positions refer to a character's feet on the adjacent clear floor. The layout uses room and furniture landmarks so positions can be traced on the eventual approved master.
 
 | Zone | Location and approach | Planned interaction |

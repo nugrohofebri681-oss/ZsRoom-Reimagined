@@ -1,4 +1,6 @@
-# Batch 01B · House art specification
+# House art specification
+
+The active design is the [single-bedroom house](HOUSE_SINGLE_BEDROOM.md). The Batch 01B through 01B.2 sections below record earlier artwork and decisions. The former two-bedroom briefs are historical.
 
 ## Original bedroom
 
